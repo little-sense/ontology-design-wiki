@@ -62,5 +62,5 @@ generic prose.
 
 ### Version Record
 
-- Implementation commit: to be recorded after final integrated validation
+- Implementation commit: `7ada2f7`
 - Label or tag: none created

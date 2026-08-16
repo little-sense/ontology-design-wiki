@@ -46,7 +46,7 @@
     "assets/stylesheets/palette.ab4e12ef.min.css": "ab4e12ef511f9c36de818455892c5c57cc3f98a8c86c36fa609601a88a720da2",
     "assets/stylesheets/palette.ab4e12ef.min.css.map": "bcf19de0132bed966de2c46b3b56b69f4bf720b2fe35e8dca22b568a017ee3f9",
     "backlog/phase-002-knowledge-system-hardening-backlog/index.html": "3250a134563ee51d63ac8063a9829751b2387326496a28f771500fbfefc4c277",
-    "deliverables-status/phase-002-knowledge-system-hardening-status/index.html": "5eec69355fca23c1f02fa4c408ee05dbdf5229909efd0053a00c5503db082f2e",
+    "deliverables-status/phase-002-knowledge-system-hardening-status/index.html": "cb20ba0ac2e63e6976d3353f436b3eeef5df724e5378bf6f516e9854dcff9244",
     "demos/phase-002-knowledge-system-hardening-demo/index.html": "5d089064df80ae4b3d3a6fd7c251310d8f7f20bad043806e6d93a41fbc02bbff",
     "foundations/conceptual-modeling/index.html": "452386669243c6ae0cc61f28e30c6f9502c223ec92b812e2b9b0b72d576fc148",
     "foundations/representation-choices/index.html": "df632fb144bfbf775c07d9d0e54cb1981758d828c52bb608ba720ff110efeb46",
@@ -77,7 +77,7 @@
     "reference/glossary/index.html": "ba66b2c2b7fcf97a7b9858a55ea537c7ff72eb94da56e0a4a1c7478fc91a3d8b",
     "reference/source-policy/index.html": "d1a794fa0b98480f03cf5af3f0b9de6335fda9b5a82c4fd3b357201ef13a08d3",
     "reference/tags/index.html": "0788500b364b750cd7a8d15f67bc3f4c9a5f4c79efa5fc48830f69877cd36304",
-    "search/search_index.json": "59612850f504aa42f6be4322bcc21f7615d7bd120bf8c1f9ab0b0360f05cac8e",
+    "search/search_index.json": "f46256854d13fa8f889f214de49debbad3082ead75889c5239905d655eed9524",
     "sitemap.xml": "0cf5c15c9e6421d502fde66b5ca16e564f151ac77a0d1a2e8641b10823ce0de4",
     "sitemap.xml.gz": "97b570f7423422dc56a222b3e162e7baf8b7fd90a15c884d6a7107af1c15ab54",
     "source-inventory/index.html": "4a48bd0fc857c58a76f8aa9aa4f6043d0ddd00c5df0f2be26d7668c2e885311a",
@@ -101,6 +101,6 @@
     "publisher": "scripts/publish-root.py@1"
   },
   "schema_version": "1.0",
-  "source_input_sha256": "ccfc2697a28d0c58613dc83fb3d780bf9a11c9b35b672b01cd757141f3d7b7a5",
-  "source_revision": "892f1211fdb73dfc5df18a6bed2bd55dca3f4899"
+  "source_input_sha256": "1264441a7debfdf2447c261f42f8914ec277c096f2060615277d8a8c2c6b7085",
+  "source_revision": "7ada2f7eea0fe46e1835d856dc66b516626d6266"
 }
