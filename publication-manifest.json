@@ -50,7 +50,7 @@
     "backlog/phase-004-tooling-knowledge-audit-backlog/index.html": "4a482b25ed5fbcfb032bcded61c410c20faac2c507e617bc05f52d09ebe414fd",
     "deliverables-status/phase-002-knowledge-system-hardening-status/index.html": "a7118872e22fa386f79af83db8ecf5865f6d63e245b4de27bace8600c064ea85",
     "deliverables-status/phase-003-contextual-ontology-workspace-status/index.html": "ca9ff830f5f0d0789d57b639d7df959650f09e107b142843379878f85bbcc03e",
-    "deliverables-status/phase-004-tooling-knowledge-audit-status/index.html": "4fc0d4cca111a17fca6dbbf2f147e6faf0de7e4f29a99632c7735bc5e48deea4",
+    "deliverables-status/phase-004-tooling-knowledge-audit-status/index.html": "dc1c830acf3a9a6a6fceca0d885a7e4ea026f04d05a5d81634c250ab73ebb052",
     "demos/phase-002-knowledge-system-hardening-demo/index.html": "26a1abf6908555d5d0d470859e1b01a27b4450a182926ec17e6db098b1ee6080",
     "demos/phase-003-contextual-ontology-workspace-demo/index.html": "eb51ccf33591a4da5c902928118be916b3ca34b42623bdf4f548a2d484f543b6",
     "demos/phase-004-tooling-knowledge-audit-demo/index.html": "ed9b6dd869a9beda0fa91a7008aac82445a944ce2dc8dfce0d449bf03f844a70",
@@ -88,7 +88,7 @@
     "reference/source-policy/index.html": "13646e5d0124bef2499ee9b478a7a0d1634de1f2d083713d874a01b87272c859",
     "reference/tags/index.html": "378cdd85d72c507d39fbb6c10bed15b71f54f0d5203a23cf0797fd5618917535",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
-    "search/search_index.json": "ae7ddc138e5b6310bd0652b962e326e80fb809d12ee9336a77718aac31ee96da",
+    "search/search_index.json": "64f00842a007d7a692a59e6b0e0b9ed234741b257049862fd755ac5f4d467ff4",
     "sitemap.xml": "89240ed73034dc720285f6e65d50a835da4aa09e2a296a28ca2b428e0db46656",
     "sitemap.xml.gz": "ed85ca68528ab16a1fca43adeea004fd3f8565cb93037865fb9a3814210bd1c5",
     "source-inventory/index.html": "55675c8c83e7269a36c881ca704b7a9de84088c3cca41813f3e3bbcb8308e39b",
@@ -119,6 +119,6 @@
     "publisher": "scripts/publish-root.py@1"
   },
   "schema_version": "1.0",
-  "source_input_sha256": "610e580eaf66d4560ecee776585f758f37cb46563873ec3842fc7743ae04dad1",
-  "source_revision": "8ec5a34d59c3189638332b61f8caab6fb44be864"
+  "source_input_sha256": "5c9a06fe58e6af2fa84155d6673362bcd511a9d9c9c057f89e5d4e3bac7b0c2d",
+  "source_revision": "7281d1afe3a616d40570d83705286e11316dcb28"
 }

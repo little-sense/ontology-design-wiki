@@ -51,4 +51,5 @@ warranted.
 
 ### Version Record
 
-Commit hash pending validation. No tag or publication push is planned.
+Audit implementation commit: `7281d1a` (`Add ontology tooling engineering guidance`).
+No tag or publication push is planned.
