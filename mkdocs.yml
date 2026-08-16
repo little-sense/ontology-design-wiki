@@ -99,6 +99,7 @@ nav:
   - LLM-Assisted Engineering:
       - Capability Map: llm-assisted/index.md
       - Controlled Architecture: llm-assisted/controlled-architecture.md
+      - Trustworthy Hybrid AI: llm-assisted/trustworthy-hybrid-ai.md
       - Evaluation Framework: llm-assisted/evaluation.md
       - Failure Modes: llm-assisted/failure-modes.md
   - Methods:

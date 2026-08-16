@@ -77,6 +77,25 @@ just model output similarity.
 
 [Local PDF](https://github.com/little-sense/ontology-design-wiki/blob/main/references/li-et-al-2026-large-language-models-for-ontology-engineering-a-systematic-literature-review.pdf)
 
+## Trustworthy AI and Cyc
+
+Doug Lenat and Gary Marcus propose sixteen desiderata for trustworthy general
+AI and five possible roles for combining LLMs with explicit knowledge and
+reasoning. Their central proposal is complementary architecture: use language
+models for linguistic breadth and candidate generation while symbolic machinery
+provides context, inference, challenge, provenance, and auditable explanation.
+
+**Practice implication:** treat generated formal knowledge as a proposal; resolve
+vocabulary and context, validate types and constraints, search for supporting and
+opposing arguments, preserve provenance, and evaluate the integrated workflow.
+
+**Evidence status:** position and architecture paper, coauthored by Cyc's
+principal creator. Cyc capability and performance descriptions are
+author-reported rather than independent comparative results.
+
+[Reviewed synthesis](../llm-assisted/trustworthy-hybrid-ai.md) ·
+[Local PDF](https://github.com/little-sense/ontology-design-wiki/blob/main/references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf)
+
 ## Curated automation landscape
 
 The local resource inventory compares research and tools including LLMs4OL,
@@ -89,4 +108,3 @@ control production changes.
 comparison.
 
 [Local Markdown](https://github.com/little-sense/ontology-design-wiki/blob/main/references/llm-ontology-development-resources.md)
-

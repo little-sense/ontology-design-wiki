@@ -16,6 +16,22 @@
         "wiki/sources/ontology-design-resources-agent-access-1194445a.md"
       ]
     },
+    "14a4c694be1194b9": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T21:21:57Z",
+      "extraction_warnings": [],
+      "file_size": 415258,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf",
+      "processing_status": "success",
+      "sha256": "579731f14bd9dab0b326b1d1a54a04f1b5c927933a88c869f057e5216058c881",
+      "source_id": "14a4c694be1194b9",
+      "title": "Getting From Generative Ai To Trustworthy Ai What Llms Might Learn From Cyc",
+      "wiki_pages_touched": [
+        "wiki/sources/getting-from-generative-ai-to-trustworthy-ai-what-llms-might-learn-from-cyc-14a4c694.md"
+      ]
+    },
     "3bce680e3233104b": {
       "created_at": null,
       "extraction_timestamp": "2026-08-16T17:22:56Z",

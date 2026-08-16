@@ -24,6 +24,7 @@ extractions and ingestion history remain under `.llm_wiki/` and `wiki/`.
 | `NeOn-GPT.pdf` | Staged ontology generation | Architecture and limitations |
 | `Ontology-Generation…pdf` | CQ-driven generation | Evaluation and incremental generation |
 | `Benchmarking…Turtle.pdf` | RDF/Turtle benchmark | Serialization controls |
+| `Getting-from-Generative-AI-to-Trustworthy-AI…pdf` | Hybrid LLM/symbolic trustworthy-AI position paper | Trust requirements and controlled integration |
 | `li-et-al-2026…pdf` | Systematic literature review | Lifecycle coverage and research gaps |
 | `llm-ontology-development-resources.md` | Tool/research inventory | Practice landscape |
 | `llm-ontology-development-resources.html` | HTML form of same inventory | Duplicate-format provenance only |

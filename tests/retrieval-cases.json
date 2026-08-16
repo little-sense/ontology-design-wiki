@@ -10,6 +10,7 @@
     {"id":"RET-005","query":"human approval review ownership and ontology governance","expected_routes":["/quality/review-and-governance/"]},
     {"id":"RET-006","query":"benchmark evaluation metrics for LLM ontology generation","expected_routes":["/llm-assisted/evaluation/"]},
     {"id":"RET-007","query":"release version identifiers deprecation migration maintenance","expected_routes":["/workflow/release-and-maintain/"]},
-    {"id":"RET-008","query":"checklist for starting a first ontology project","expected_routes":["/start/first-project/"]}
+    {"id":"RET-008","query":"checklist for starting a first ontology project","expected_routes":["/start/first-project/"]},
+    {"id":"RET-009","query":"trustworthy hybrid AI combine LLM symbolic reasoning provenance context","expected_routes":["/llm-assisted/trustworthy-hybrid-ai/"]}
   ]
 }

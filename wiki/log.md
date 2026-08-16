@@ -161,3 +161,21 @@
 - Full recovered text retained locally under ignored `.cache/`; only reviewed synthesis was promoted.
 - Updated [[sources/building-large-knowledge-based-systems-lenat-guha-c5e7f7a4]].
 - Added [[synthesis/lessons-from-large-knowledge-base-engineering]].
+## [2026-08-16 21:21] ingest | Getting From Generative Ai To Trustworthy Ai What Llms Might Learn From Cyc
+
+- Source: `references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf`
+- Source ID: `14a4c694be1194b9`
+- Status: success
+- Pages created:
+  - [[sources/getting-from-generative-ai-to-trustworthy-ai-what-llms-might-learn-from-cyc-14a4c694]]
+- Pages updated:
+  - None
+- Warnings:
+  - None
+
+## [2026-08-16 21:45] synthesis | Getting from Generative AI to Trustworthy AI
+
+- Read the complete 21-page, 10,845-word deterministic extraction.
+- Updated [[sources/getting-from-generative-ai-to-trustworthy-ai-what-llms-might-learn-from-cyc-14a4c694]].
+- Added [[synthesis/trustworthy-hybrid-ai-requirements]].
+- Promoted reviewed guidance with explicit position-paper and self-report limits.

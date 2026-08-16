@@ -19,8 +19,9 @@ be an explicit operation accompanied by an updated hash and ingest review.
 ## Provenance
 
 - Snapshot source: `/code/repos/references/`
+- Additional user-supplied source: `/code/references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf`
 - Snapshot date: 2026-08-16
-- Selected files: 14
+- Selected files: 15
 - Supported types: PDF, HTML, Markdown
 
 ## SHA-256 Inventory
@@ -32,6 +33,7 @@ topics, and known conflicts. `scripts/validate-knowledge.py` checks the registry
 the immutable files.
 
 ```text
+579731f14bd9dab0b326b1d1a54a04f1b5c927933a88c869f057e5216058c881  references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf
 10baa0da4acc1894dff6963ae924436bf7f7bc37891cd646cc72409f0fb6e42a  references/ontology_design_resources_agent_access.md
 288230eedd57be087143c36981f644d2007483e61e19d15efeedc2ae7ea3fa15  references/GuarinoWeltyOntoCleanv3.pdf
 2d0403f16e5a5492fdff2c6feb460c24012727c133c0d213fc033b85d82cc68c  references/Benchmarking-the-Abilities-of-Large-Language-Models-for-RDF-Knowledge-Graph-Creation-and-Comprehension-How-Well-Do-LLMs-speak-turtle.pdf

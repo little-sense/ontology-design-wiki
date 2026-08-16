@@ -44,5 +44,5 @@ proposal + evidence + deterministic gates + accountable review = eligible change
 ```
 
 Continue to the [controlled architecture](controlled-architecture.md),
+[trustworthy hybrid architecture](trustworthy-hybrid-ai.md),
 [evaluation framework](evaluation.md), and [failure modes](failure-modes.md).
-
