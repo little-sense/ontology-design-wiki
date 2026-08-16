@@ -107,6 +107,13 @@ nav:
       - Foundational Methods: methods/foundational-methods.md
       - Large Knowledge-Base Engineering: methods/large-knowledge-base-engineering.md
       - LLM Research Systems: methods/llm-research-systems.md
+  - Ontology Tooling:
+      - Engineering Ontology Tooling: tooling/index.md
+      - Knowledge Contracts: tooling/knowledge-contracts.md
+      - Code Evidence and Grounding: tooling/code-evidence-and-grounding.md
+      - Proposals, Review, and Agent Interfaces: tooling/proposal-review-and-agent-interfaces.md
+      - Canvas and Semantic Views: tooling/canvas-and-semantic-views.md
+      - Build and Evaluate the Toolchain: tooling/development-and-evaluation.md
   - Literature:
       - Corpus Guide: literature/index.md
       - Foundational Sources: literature/foundational-sources.md
@@ -139,3 +146,7 @@ nav:
       - Phase 003 Backlog: backlog/phase-003-contextual-ontology-workspace-backlog.md
       - Phase 003 Demo Plan: demos/phase-003-contextual-ontology-workspace-demo.md
       - Phase 003 Status: deliverables-status/phase-003-contextual-ontology-workspace-status.md
+      - Phase 004 Requirements: phases/phase-004-tooling-knowledge-audit-engineering-requirements.md
+      - Phase 004 Backlog: backlog/phase-004-tooling-knowledge-audit-backlog.md
+      - Phase 004 Demo: demos/phase-004-tooling-knowledge-audit-demo.md
+      - Phase 004 Status: deliverables-status/phase-004-tooling-knowledge-audit-status.md

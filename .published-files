@@ -45,10 +45,13 @@ assets/stylesheets/palette.ab4e12ef.min.css
 assets/stylesheets/palette.ab4e12ef.min.css.map
 backlog/phase-002-knowledge-system-hardening-backlog/index.html
 backlog/phase-003-contextual-ontology-workspace-backlog/index.html
+backlog/phase-004-tooling-knowledge-audit-backlog/index.html
 deliverables-status/phase-002-knowledge-system-hardening-status/index.html
 deliverables-status/phase-003-contextual-ontology-workspace-status/index.html
+deliverables-status/phase-004-tooling-knowledge-audit-status/index.html
 demos/phase-002-knowledge-system-hardening-demo/index.html
 demos/phase-003-contextual-ontology-workspace-demo/index.html
+demos/phase-004-tooling-knowledge-audit-demo/index.html
 foundations/conceptual-modeling/index.html
 foundations/representation-choices/index.html
 foundations/scope-and-competency-questions/index.html
@@ -69,6 +72,7 @@ methods/large-knowledge-base-engineering/index.html
 methods/llm-research-systems/index.html
 phases/phase-002-knowledge-system-hardening-engineering-requirements/index.html
 phases/phase-003-contextual-ontology-workspace-engineering-requirements/index.html
+phases/phase-004-tooling-knowledge-audit-engineering-requirements/index.html
 process/conflicts-and-supersession/index.html
 process/contributing-and-review/index.html
 process/knowledge-lifecycle/index.html
@@ -97,6 +101,12 @@ specs/technical-specification/index.html
 start/first-project/index.html
 start/index.html
 stylesheets/extra.css
+tooling/canvas-and-semantic-views/index.html
+tooling/code-evidence-and-grounding/index.html
+tooling/development-and-evaluation/index.html
+tooling/index.html
+tooling/knowledge-contracts/index.html
+tooling/proposal-review-and-agent-interfaces/index.html
 workflow/formalize-and-implement/index.html
 workflow/index.html
 workflow/release-and-maintain/index.html

@@ -11,6 +11,11 @@
     {"id":"RET-006","query":"benchmark evaluation metrics for LLM ontology generation","expected_routes":["/llm-assisted/evaluation/"]},
     {"id":"RET-007","query":"release version identifiers deprecation migration maintenance","expected_routes":["/workflow/release-and-maintain/"]},
     {"id":"RET-008","query":"checklist for starting a first ontology project","expected_routes":["/start/first-project/"]},
-    {"id":"RET-009","query":"trustworthy hybrid AI combine LLM symbolic reasoning provenance context","expected_routes":["/llm-assisted/trustworthy-hybrid-ai/"]}
+    {"id":"RET-009","query":"trustworthy hybrid AI combine LLM symbolic reasoning provenance context","expected_routes":["/llm-assisted/trustworthy-hybrid-ai/"]},
+    {"id":"RET-010","query":"how to build ontology tooling knowledge contracts filesystem schemas stable error codes","expected_routes":["/tooling/knowledge-contracts/"]},
+    {"id":"RET-011","query":"source code evidence grounding bundle microtheory included excluded context agent","expected_routes":["/tooling/code-evidence-and-grounding/"]},
+    {"id":"RET-012","query":"proposal first MCP agent tools human review promotion capability","expected_routes":["/tooling/proposal-review-and-agent-interfaces/"]},
+    {"id":"RET-013","query":"ontology canvas semantic view graph projection evidence relations","expected_routes":["/tooling/canvas-and-semantic-views/"]},
+    {"id":"RET-014","query":"test evaluate build contextual ontology toolchain end to end","expected_routes":["/tooling/development-and-evaluation/"]}
   ]
 }

@@ -48,3 +48,13 @@ tags: [reference, checklist, quality]
 - [ ] Canonical publication URLs resolve.
 - [ ] The release can be rebuilt from version-controlled inputs.
 
+## Ontology tooling gate
+
+- [ ] Canonical records and derived projections are distinguishable.
+- [ ] Stable IDs, lifecycle states, evidence, and contexts validate across files.
+- [ ] Code extraction is deterministic, root-restricted, and observation-only.
+- [ ] Grounding reports included, excluded, missing, and conflicting context.
+- [ ] Read commands are non-mutating and proposal writes do not alter canonical knowledge.
+- [ ] Review and promotion use capabilities distinct from proposal authorship.
+- [ ] Canvas layout cannot change semantics or bypass governance.
+- [ ] Labeled retrieval and end-to-end workflow cases publish denominators.

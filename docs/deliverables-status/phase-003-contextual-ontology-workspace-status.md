@@ -8,10 +8,12 @@ description: Current planning status for microtheories, agent grounding, governe
 ## Executive Summary
 
 - Product architecture, engineering requirements, backlog, and demo plan are documented.
-- The plan extends `llm_wiki` with microtheories, canonical structured knowledge, proposals, reviews, agent tools, and canvas views.
-- Implementation has not started; all nine delivery slices remain planned.
-- The first decision gate is a filesystem-backed contract and three-context pilot, not a database or UI framework.
-- The next step is COW-001, followed by COW-002 validation against real repository contexts.
+- COW-001 through COW-009 were implemented in `repos/ontology-tools`.
+- The implementation includes contracts, pilot contexts, code evidence, agent
+  grounding, governed proposals, review, MCP adapter, canvas, and evaluation.
+- The filesystem-backed pilot passed its contract, retrieval, unit, integration,
+  security, visual, and end-to-end acceptance checks.
+- Phase 004 now incorporates implementation lessons into canonical wiki guidance.
 
 ## Details
 
@@ -24,13 +26,15 @@ description: Current planning status for microtheories, agent grounding, governe
   evaluation, and phase gates.
 - Created stable COW-001 through COW-009 backlog items with implementation and
   verification expectations.
+- Implemented and committed all nine slices in `repos/ontology-tools`.
+- Reconciled the wiki with the implementation during the Phase 004 audit.
 
 ### Planned or Deferred Items
 
-- All implementation slices are planned.
 - Database, embedding index, frontend framework, graph-layout library, and
   language parser choices are intentionally deferred until measured need.
-- MCP promotion capability remains deferred until proposal and review controls pass.
+- MCP promotion remains deliberately unavailable by default; local proposal and
+  review controls pass, but unattended promotion is outside the trust policy.
 
 ### Files Changed
 
@@ -49,19 +53,20 @@ None for planning.
 
 The planned demonstration is documented in
 [Phase 003 Contextual Ontology Workspace Demo Plan](../demos/phase-003-contextual-ontology-workspace-demo.md).
-Planning acceptance requires strict documentation, knowledge, retrieval, wiki,
-and publication checks. Product and canvas evidence begins with implementation.
+Implementation evidence is recorded in `repos/ontology-tools`, including its
+phase demo, screenshot, walkthrough video, and automated validation scripts.
 
 ### Video
 
-Not applicable to planning-only delivery. COW-008 explicitly requires a visual
-walkthrough video when the canvas is implemented.
+The implemented canvas evidence is stored in
+`repos/ontology-tools/demos/canvas-walkthrough.mp4` with a browser screenshot.
 
 ### Acceptance Criteria Status
 
-- Planning package and executable backlog: complete after validation.
-- Product implementation requirements COW-001 through COW-013: not started.
-- Phase backlog COW-001 through COW-009: planned.
+- Planning package and executable backlog: complete.
+- Product implementation requirements COW-001 through COW-013: complete at the
+  scoped local-pilot quality bar.
+- Phase backlog COW-001 through COW-009: complete.
 
 ### Risks
 
@@ -71,11 +76,12 @@ in incomplete retrieved context. The backlog gates each expansion on pilot evide
 
 ### Next Phase
 
-Execute COW-001 as a small backlog slice: schemas, readable fixtures, validator,
-and negative tests. Then model the three pilot microtheories in COW-002 before
-selecting storage or UI technologies.
+Integrate the tools with a real consumer repository, collect human feedback on
+microtheory authoring and review ergonomics, and use measured failures to decide
+whether additional parsers, retrieval methods, storage, or UI technology are warranted.
 
 ### Version Record
 
 - Planning commit: `29938da` (`Document contextual ontology workspace plan`)
+- Implementation repository commits: `dfdf063`, `8bfdbe6`, and `436d988`
 - Label or tag: none planned

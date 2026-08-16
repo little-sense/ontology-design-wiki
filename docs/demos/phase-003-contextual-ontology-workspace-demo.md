@@ -7,8 +7,9 @@ description: Planned command and visual evidence for the microtheory-based agent
 
 ## Purpose
 
-This is the acceptance-demo specification for the planned product track. It does
-not claim that Phase 003 implementation is complete.
+This was the acceptance-demo specification for the product track. The plan was
+implemented in `repos/ontology-tools`; its phase demo and validation scripts now
+provide the observed evidence for this walkthrough.
 
 ## Setup
 
@@ -84,3 +85,10 @@ The first implementation will not demonstrate arbitrary-language code parsing,
 hosted collaboration, semantic theorem proving, automatic policy ratification,
 or a production-scale graph store. Those capabilities require evidence from the
 pilot and are not presumed necessary.
+
+## Observed Implementation Evidence
+
+The local pilot validates 18 records, passes six of six labeled context cases at
+precision and recall 1.0, passes 17 automated tests, and completes the isolated
+proposal-to-canvas e2e flow. Visual evidence is stored in the implementation
+repository under `demos/canvas-overview.png` and `demos/canvas-walkthrough.mp4`.

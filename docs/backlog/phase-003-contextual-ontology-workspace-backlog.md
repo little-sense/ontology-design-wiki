@@ -9,15 +9,15 @@ description: Testable delivery slices for microtheories, code evidence, agent to
 
 | ID | Title | Dependency | Status |
 | --- | --- | --- | --- |
-| COW-001 | Microtheory and knowledge contracts | Phase 002 governance | Planned |
-| COW-002 | Pilot microtheories | COW-001 | Planned |
-| COW-003 | Code-evidence extraction | COW-001, COW-002 | Planned |
-| COW-004 | Agent read and grounding CLI | COW-001–COW-003 | Planned |
-| COW-005 | Proposal and semantic-diff workflow | COW-004 | Planned |
-| COW-006 | Human review and promotion workflow | COW-005 | Planned |
-| COW-007 | MCP-compatible agent adapter | Stable COW-004–COW-006 API | Planned |
-| COW-008 | Versioned ontology canvas | COW-001, COW-005, COW-006 | Planned |
-| COW-009 | Comparative evaluation and hardening | All prior slices | Planned |
+| COW-001 | Microtheory and knowledge contracts | Phase 002 governance | Complete |
+| COW-002 | Pilot microtheories | COW-001 | Complete |
+| COW-003 | Code-evidence extraction | COW-001, COW-002 | Complete |
+| COW-004 | Agent read and grounding CLI | COW-001–COW-003 | Complete |
+| COW-005 | Proposal and semantic-diff workflow | COW-004 | Complete |
+| COW-006 | Human review and promotion workflow | COW-005 | Complete |
+| COW-007 | MCP-compatible agent adapter | Stable COW-004–COW-006 API | Complete |
+| COW-008 | Versioned ontology canvas | COW-001, COW-005, COW-006 | Complete |
+| COW-009 | Comparative evaluation and hardening | All prior slices | Complete |
 
 ## COW-001 — Microtheory and Knowledge Contracts
 
@@ -44,7 +44,7 @@ its knowledge neighborhood.
 **Acceptance criteria:** schemas and validator support all required unit types;
 valid fixtures pass and every negative fixture fails with a stable error code.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-002 — Pilot Microtheories
 
@@ -67,7 +67,7 @@ contexts are included while an unrelated context is excluded.
 **Acceptance criteria:** three reviewed contexts validate, contain evidence, and
 support at least six labeled context-selection cases.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-003 — Code-Evidence Extraction
 
@@ -92,7 +92,7 @@ change a fixture and report a semantic code-anchor diff.
 **Acceptance criteria:** all anchors resolve to the pinned revision, no extractor
 output is ratified automatically, and stale anchors are detected.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-004 — Agent Read and Grounding CLI
 
@@ -116,7 +116,7 @@ irrelevant context against labels.
 **Acceptance criteria:** read operations are offline and non-mutating; grounding
 reports included, excluded, missing, stale, and conflicting context explicitly.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-005 — Proposal and Semantic-Diff Workflow
 
@@ -140,7 +140,7 @@ diff from Git.
 **Acceptance criteria:** every proposal identifies author/agent, base revision,
 evidence, microtheory, impact, and lifecycle; canonical knowledge remains unchanged.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-006 — Human Review and Promotion Workflow
 
@@ -165,7 +165,7 @@ promotion → rollback/supersession.
 **Acceptance criteria:** review history is append-only, promotion is reproducible,
 and no proposal can promote itself without explicit policy evidence.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-007 — MCP-Compatible Agent Adapter
 
@@ -190,7 +190,7 @@ proposal without receiving promotion capability.
 **Acceptance criteria:** adapter behavior matches CLI contracts and cannot bypass
 workspace roots, lifecycle, or authorization.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-008 — Versioned Ontology Canvas
 
@@ -216,7 +216,7 @@ proposal, refresh, and verify durable state.
 from proposed state, filter by context/status, and review without editing canonical
 graph data directly.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## COW-009 — Comparative Evaluation and Hardening
 
@@ -243,7 +243,7 @@ promotion → publication → canvas flow.
 meet agreed improvement thresholds without unacceptable irrelevant context or
 unsafe promotions, and all security and workflow checks pass.
 
-**Status:** Planned.
+**Status:** Complete in `repos/ontology-tools`.
 
 ## Replanning Gates
 

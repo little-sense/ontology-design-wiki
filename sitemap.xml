@@ -21,6 +21,10 @@
          <lastmod>2026-08-16</lastmod>
     </url>
     <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/backlog/phase-004-tooling-knowledge-audit-backlog/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-002-knowledge-system-hardening-status/</loc>
          <lastmod>2026-08-16</lastmod>
     </url>
@@ -29,11 +33,19 @@
          <lastmod>2026-08-16</lastmod>
     </url>
     <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-004-tooling-knowledge-audit-status/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-002-knowledge-system-hardening-demo/</loc>
          <lastmod>2026-08-16</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-003-contextual-ontology-workspace-demo/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-004-tooling-knowledge-audit-demo/</loc>
          <lastmod>2026-08-16</lastmod>
     </url>
     <url>
@@ -106,6 +118,10 @@
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-003-contextual-ontology-workspace-engineering-requirements/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-004-tooling-knowledge-audit-engineering-requirements/</loc>
          <lastmod>2026-08-16</lastmod>
     </url>
     <url>
@@ -190,6 +206,30 @@
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/start/first-project/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/tooling/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/tooling/canvas-and-semantic-views/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/tooling/code-evidence-and-grounding/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/tooling/development-and-evaluation/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/tooling/knowledge-contracts/</loc>
+         <lastmod>2026-08-16</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/tooling/proposal-review-and-agent-interfaces/</loc>
          <lastmod>2026-08-16</lastmod>
     </url>
     <url>

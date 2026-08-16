@@ -87,13 +87,13 @@ useful proposal mechanisms but does not remove those responsibilities. See the
 | Design CI quality gates | [Reasoning, SHACL, and tests](quality/reasoning-shacl-tests.md) |
 | Evaluate an ontology-generating LLM | [Evaluation framework](llm-assisted/evaluation.md) |
 | Compare ontology methods | [Method comparison](methods/index.md) |
+| Build tools for contextual knowledge and coding agents | [Engineering ontology tooling](tooling/index.md) |
 | Trace claims to sources | [Corpus guide](literature/index.md) |
 
 ## Evidence and editorial status
 
-The site is an editorial synthesis of 14 locally preserved sources plus curated
+The site is an editorial synthesis of 15 locally preserved sources plus curated
 links to public standards and tools. Research claims link to literature notes;
 recommendations combine those sources with explicit engineering judgment. The
 raw ingestion record remains under `wiki/` and `.llm_wiki/`. Read the
 [source and access policy](reference/source-policy.md) for boundaries.
-
