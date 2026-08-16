@@ -130,7 +130,12 @@ nav:
       - Delivery Status: specs/delivery-status.md
       - Source Inventory: source-inventory.md
       - Documentation Tooling: installed-software.md
+      - Contextual Ontology Workspace: specs/contextual-ontology-workspace.md
       - Phase 002 Requirements: phases/phase-002-knowledge-system-hardening-engineering-requirements.md
       - Phase 002 Backlog: backlog/phase-002-knowledge-system-hardening-backlog.md
       - Phase 002 Demo: demos/phase-002-knowledge-system-hardening-demo.md
       - Phase 002 Status: deliverables-status/phase-002-knowledge-system-hardening-status.md
+      - Phase 003 Requirements: phases/phase-003-contextual-ontology-workspace-engineering-requirements.md
+      - Phase 003 Backlog: backlog/phase-003-contextual-ontology-workspace-backlog.md
+      - Phase 003 Demo Plan: demos/phase-003-contextual-ontology-workspace-demo.md
+      - Phase 003 Status: deliverables-status/phase-003-contextual-ontology-workspace-status.md
