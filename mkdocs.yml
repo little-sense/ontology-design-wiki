@@ -1,0 +1,125 @@
+site_name: Ontology Design Knowledge Base
+site_description: A source-grounded field guide to ontology design and LLM-assisted ontology engineering.
+site_url: https://little-sense.github.io/ontology-design-wiki/
+repo_url: https://github.com/little-sense/ontology-design-wiki
+repo_name: little-sense/ontology-design-wiki
+edit_uri: edit/main/docs/
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+strict: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    logo: material/graph-outline
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/little-sense/ontology-design-wiki
+  generator: false
+
+copyright: Source-grounded editorial synthesis. See each page for attribution and evidence boundaries.
+
+nav:
+  - Home: index.md
+  - Start Here:
+      - Orientation: start/index.md
+      - First Ontology Project: start/first-project.md
+  - Foundations:
+      - What an Ontology Is: foundations/what-is-an-ontology.md
+      - Scope and Competency Questions: foundations/scope-and-competency-questions.md
+      - Conceptual Modeling: foundations/conceptual-modeling.md
+      - Representation Choices: foundations/representation-choices.md
+  - Workflow:
+      - End-to-End Lifecycle: workflow/index.md
+      - Requirements to Model: workflow/requirements-to-model.md
+      - Formalize and Implement: workflow/formalize-and-implement.md
+      - Release and Maintain: workflow/release-and-maintain.md
+  - Quality:
+      - Quality Model: quality/index.md
+      - Taxonomy and OntoClean: quality/taxonomy-and-ontoclean.md
+      - Reasoning, SHACL, and Tests: quality/reasoning-shacl-tests.md
+      - Review and Governance: quality/review-and-governance.md
+  - LLM-Assisted Engineering:
+      - Capability Map: llm-assisted/index.md
+      - Controlled Architecture: llm-assisted/controlled-architecture.md
+      - Evaluation Framework: llm-assisted/evaluation.md
+      - Failure Modes: llm-assisted/failure-modes.md
+  - Methods:
+      - Method Comparison: methods/index.md
+      - Foundational Methods: methods/foundational-methods.md
+      - LLM Research Systems: methods/llm-research-systems.md
+  - Literature:
+      - Corpus Guide: literature/index.md
+      - Foundational Sources: literature/foundational-sources.md
+      - LLM and Automation Sources: literature/llm-sources.md
+  - Reference:
+      - Glossary: reference/glossary.md
+      - Checklists: reference/checklists.md
+      - Source and Access Policy: reference/source-policy.md
+      - Tags: reference/tags.md
+  - Publication Design:
+      - Product Requirements: specs/product-requirements.md
+      - Technical Specification: specs/technical-specification.md
+      - Editorial Specification: specs/editorial-specification.md
+      - Multi-phase Plan: specs/multi-phase-plan.md
+      - Demo Evidence: specs/demo.md
+      - Delivery Status: specs/delivery-status.md
+      - Source Inventory: source-inventory.md
+      - Documentation Tooling: installed-software.md

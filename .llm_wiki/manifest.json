@@ -1,0 +1,231 @@
+{
+  "sources": {
+    "1194445a337b3ef9": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:56Z",
+      "extraction_warnings": [],
+      "file_size": 14419,
+      "file_type": "md",
+      "modified_at": null,
+      "original_path": "references/ontology_design_resources_agent_access.md",
+      "processing_status": "success",
+      "sha256": "10baa0da4acc1894dff6963ae924436bf7f7bc37891cd646cc72409f0fb6e42a",
+      "source_id": "1194445a337b3ef9",
+      "title": "Ontology Design Resources Agent Access",
+      "wiki_pages_touched": [
+        "wiki/sources/ontology-design-resources-agent-access-1194445a.md"
+      ]
+    },
+    "3bce680e3233104b": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:56Z",
+      "extraction_warnings": [],
+      "file_size": 19168,
+      "file_type": "html",
+      "modified_at": null,
+      "original_path": "references/ontology_design_resources_agent_access.html",
+      "processing_status": "success",
+      "sha256": "747b15db5b13aad3a362357fc1175b60e1f08ad2087f3670097eb9554504a7d0",
+      "source_id": "3bce680e3233104b",
+      "title": "Ontology Design Resources \u2014 Links and Agent Access",
+      "wiki_pages_touched": [
+        "wiki/sources/ontology-design-resources-links-and-agent-access-3bce680e.md"
+      ]
+    },
+    "54051887cb467b6f": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:45Z",
+      "extraction_warnings": [],
+      "file_size": 1299790,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/Benchmarking-the-Abilities-of-Large-Language-Models-for-RDF-Knowledge-Graph-Creation-and-Comprehension-How-Well-Do-LLMs-speak-turtle.pdf",
+      "processing_status": "success",
+      "sha256": "2d0403f16e5a5492fdff2c6feb460c24012727c133c0d213fc033b85d82cc68c",
+      "source_id": "54051887cb467b6f",
+      "title": "Benchmarking the Abilities of Large Language Models for RDF Knowledge Graph Creation and Comprehension: How Well Do LLMs Speak Turtle?",
+      "wiki_pages_touched": [
+        "wiki/sources/benchmarking-the-abilities-of-large-language-models-for-rdf-knowledge-graph-creation-and-comprehension-how-well-do-llms-speak-turtle-54051887.md"
+      ]
+    },
+    "6e1f358a4c0af814": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:54Z",
+      "extraction_warnings": [],
+      "file_size": 6845,
+      "file_type": "md",
+      "modified_at": null,
+      "original_path": "references/llm-ontology-development-resources.md",
+      "processing_status": "success",
+      "sha256": "702d57f1cf544e4a634ac719cccec7516a53c14b2308c21f97429b446bb8ef26",
+      "source_id": "6e1f358a4c0af814",
+      "title": "Llm Ontology Development Resources",
+      "wiki_pages_touched": [
+        "wiki/sources/llm-ontology-development-resources-6e1f358a.md"
+      ]
+    },
+    "6eb398825cf63476": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:50Z",
+      "extraction_warnings": [],
+      "file_size": 1287110,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/Ontology-Generation-using-Large-Language-Models.pdf",
+      "processing_status": "success",
+      "sha256": "68b551c49e5c2d7d6c8abb049cb2db3d631e44d52bbd84e8ca646a0b2e7702bb",
+      "source_id": "6eb398825cf63476",
+      "title": "Ontology Generation Using Large Language Models",
+      "wiki_pages_touched": [
+        "wiki/sources/ontology-generation-using-large-language-models-6eb39882.md"
+      ]
+    },
+    "7f8c6704e0bfaa60": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:55Z",
+      "extraction_warnings": [],
+      "file_size": 386271,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/ontolingua-kaj-1993.pdf",
+      "processing_status": "success",
+      "sha256": "ffa4b4476a1f95a5572e741c7a7cafb0d7793d2139c5268c8b4071c45906459e",
+      "source_id": "7f8c6704e0bfaa60",
+      "title": "Knowledge Systems LaboratorySeptember 1992",
+      "wiki_pages_touched": [
+        "wiki/sources/knowledge-systems-laboratoryseptember-1992-7f8c6704.md"
+      ]
+    },
+    "831378deb78f5459": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:49Z",
+      "extraction_warnings": [],
+      "file_size": 1607600,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/NeOn-GPT.pdf",
+      "processing_status": "success",
+      "sha256": "81a3b9f794ad4944847d7c833b9f492bb4d74b4a53b4d79dcfa5aadf5fa0fda5",
+      "source_id": "831378deb78f5459",
+      "title": "Neon Gpt",
+      "wiki_pages_touched": [
+        "wiki/sources/neon-gpt-831378de.md"
+      ]
+    },
+    "856282849511bf20": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:48Z",
+      "extraction_warnings": [],
+      "file_size": 595360,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/LLMs4OL-Large-Language-Models\u200c-for-Ontology-Learning.pdf",
+      "processing_status": "success",
+      "sha256": "586ea4a177d57a8e2893afafdec6b4004f7dd0b5047f07c534dd174b2fd623a7",
+      "source_id": "856282849511bf20",
+      "title": "Llms4Ol Large Language Models\u200c For Ontology Learning",
+      "wiki_pages_touched": [
+        "wiki/sources/llms4ol-large-language-models-for-ontology-learning-85628284.md"
+      ]
+    },
+    "9b10215ae146ded2": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:54Z",
+      "extraction_warnings": [],
+      "file_size": 2009750,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/li-et-al-2026-large-language-models-for-ontology-engineering-a-systematic-literature-review.pdf",
+      "processing_status": "success",
+      "sha256": "c449234c3d54c2151008e98d7ac88c8f03c7013c2eefa0e7a503ac7c81c70d35",
+      "source_id": "9b10215ae146ded2",
+      "title": "Large Language Models for Ontology Engineering: A Systematic Literature\u00a0Review",
+      "wiki_pages_touched": [
+        "wiki/sources/large-language-models-for-ontology-engineering-a-systematic-literature-review-9b10215a.md"
+      ]
+    },
+    "a716e9bc71fd5cc1": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:54Z",
+      "extraction_warnings": [],
+      "file_size": 11549,
+      "file_type": "html",
+      "modified_at": null,
+      "original_path": "references/llm-ontology-development-resources.html",
+      "processing_status": "success",
+      "sha256": "572ec9dedcca05708ac1462531e407c43595896c3eab9159f81d056bbce6a2f6",
+      "source_id": "a716e9bc71fd5cc1",
+      "title": "Resources for Automatic LLM Ontology Development",
+      "wiki_pages_touched": [
+        "wiki/sources/resources-for-automatic-llm-ontology-development-a716e9bc.md"
+      ]
+    },
+    "b3427b0eff1e92a5": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:56Z",
+      "extraction_warnings": [],
+      "file_size": 513514,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/ontology101.pdf",
+      "processing_status": "success",
+      "sha256": "f7b4ecf125ca0bed5f39cf5586a7ee2f3237a7f851cf799e229a4b3fcc1ebc1d",
+      "source_id": "b3427b0eff1e92a5",
+      "title": "Ontology101",
+      "wiki_pages_touched": [
+        "wiki/sources/ontology101-b3427b0e.md"
+      ]
+    },
+    "b7974d0e0373df6a": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:44Z",
+      "extraction_warnings": [],
+      "file_size": 423407,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/96-ker-intro-ontologies.pdf",
+      "processing_status": "success",
+      "sha256": "c12f569b074710cf6a794948881bb8bb1b7196c768ec090f7c4229056b3ff334",
+      "source_id": "b7974d0e0373df6a",
+      "title": "tr191-ker.dvi",
+      "wiki_pages_touched": [
+        "wiki/sources/tr191-ker-dvi-b7974d0e.md"
+      ]
+    },
+    "c5e7f7a4d5d202d9": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:51Z",
+      "extraction_warnings": [
+        "PDF extraction failed: Stream has ended unexpectedly"
+      ],
+      "file_size": 4177920,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/building-large-knowledge-based-systems-lenat-guha.pdf",
+      "processing_status": "partial",
+      "sha256": "9ee0388bfff64804b45b75062c27e863621329842a62bf3e20935ef435a5d50a",
+      "source_id": "c5e7f7a4d5d202d9",
+      "title": "Building Large Knowledge Based Systems Lenat Guha",
+      "wiki_pages_touched": [
+        "wiki/sources/building-large-knowledge-based-systems-lenat-guha-c5e7f7a4.md"
+      ]
+    },
+    "f1d3ab21c66e43e5": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-16T17:22:47Z",
+      "extraction_warnings": [],
+      "file_size": 348569,
+      "file_type": "pdf",
+      "modified_at": null,
+      "original_path": "references/GuarinoWeltyOntoCleanv3.pdf",
+      "processing_status": "success",
+      "sha256": "288230eedd57be087143c36981f644d2007483e61e19d15efeedc2ae7ea3fa15",
+      "source_id": "f1d3ab21c66e43e5",
+      "title": "Guarinoweltyontocleanv3",
+      "wiki_pages_touched": [
+        "wiki/sources/guarinoweltyontocleanv3-f1d3ab21.md"
+      ]
+    }
+  },
+  "version": 1
+}

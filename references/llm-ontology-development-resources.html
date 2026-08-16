@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curated papers, tools, benchmarks, standards, and a prototype stack for automatic LLM ontology development.">
+  <title>Resources for Automatic LLM Ontology Development</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --panel: #ffffff;
+      --text: #172033;
+      --muted: #566176;
+      --line: #d9dfeb;
+      --accent: #3157d5;
+      --accent-soft: #eaf0ff;
+      --shadow: 0 12px 35px rgba(28, 39, 68, .08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(1500px, calc(100% - 32px)); margin: 42px auto 72px; }
+    header { margin-bottom: 24px; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -.03em; }
+    h2 { margin: 38px 0 14px; font-size: 1.35rem; }
+    p { max-width: 82ch; }
+    .lede { color: var(--muted); font-size: 1.04rem; }
+    .updated { color: var(--muted); font-size: .9rem; }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 1050px; }
+    th, td { padding: 13px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { position: sticky; top: 0; background: var(--accent-soft); font-size: .86rem; letter-spacing: .02em; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: color-mix(in srgb, var(--accent-soft) 40%, transparent); }
+    td:first-child { font-weight: 700; min-width: 220px; }
+    td:nth-child(2), td:nth-child(3) { min-width: 150px; }
+    td:nth-child(4), td:nth-child(5) { min-width: 260px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .stack table { min-width: 700px; }
+    .stack td:first-child { width: 190px; }
+    .workflow, .rule {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 18px 22px;
+    }
+    ol { margin: 0; padding-left: 1.35rem; }
+    li + li { margin-top: 7px; }
+    .rule { margin-top: 22px; border-left: 5px solid var(--accent); }
+    .rule strong { color: var(--accent); }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10141d;
+        --panel: #171d28;
+        --text: #edf1f8;
+        --muted: #abb5c7;
+        --line: #30394a;
+        --accent: #9bb3ff;
+        --accent-soft: #222d4e;
+        --shadow: none;
+      }
+    }
+    @media print {
+      body { background: #fff; color: #000; font-size: 10px; }
+      main { width: 100%; margin: 0; }
+      .table-wrap, .workflow, .rule { box-shadow: none; }
+      th { position: static; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Resources for Automatic LLM Ontology Development</h1>
+    <p class="lede">A curated set of papers, implementations, benchmarks, standards, and validation tools. “Ontology development” means creating or refining the schema/TBox—classes, properties, relations, and axioms. Ontology-guided knowledge extraction primarily populates instances or the ABox.</p>
+    <p class="updated">Updated August 16, 2026</p>
+  </header>
+
+  <section class="table-wrap" aria-label="Ontology development resources">
+    <table>
+      <thead><tr><th>Resource</th><th>Type</th><th>Ontology stage</th><th>Best use</th><th>Important caveat</th><th>Links</th></tr></thead>
+      <tbody>
+        <tr><td>Large Language Models for Ontology Engineering: A Systematic Literature Review</td><td>Survey</td><td>Entire lifecycle</td><td>Mapping requirements, learning, matching, completion, validation, and maintenance</td><td>Broad overview rather than an implementation</td><td><a href="https://journals.sagepub.com/doi/abs/10.1177/22104968261465514">Journal article</a></td></tr>
+        <tr><td>Ontology Generation Using Large Language Models</td><td>Paper + materials</td><td>Requirements → OWL/TBox</td><td>Generating OWL drafts from user stories and competency questions; introduces Memoryless CQ-by-CQ and Ontogenia</td><td>Generated drafts still exhibit modeling mistakes and variable quality</td><td><a href="https://arxiv.org/abs/2503.05388">Paper</a></td></tr>
+        <tr><td>NeOn-GPT</td><td>Paper + artifacts</td><td>Domain description → Turtle</td><td>A staged, domain-independent prompt pipeline grounded in the NeOn methodology</td><td>Ontologies can be logically valid yet semantically shallow</td><td><a href="https://2024.eswc-conferences.org/wp-content/uploads/2024/05/77770034.pdf">Paper</a> · <a href="https://zenodo.org/records/11221931">Artifacts</a></td></tr>
+        <tr><td>LLMs4OL</td><td>Framework + code + datasets</td><td>Terms, taxonomy, relations</td><td>Building modular ontology-learning components with separately measurable tasks</td><td>Does not by itself solve end-to-end governance or release management</td><td><a href="https://arxiv.org/abs/2307.16648">Paper</a> · <a href="https://github.com/HamedBabaei/LLMs4OL">Code</a> · <a href="https://sites.google.com/view/llms4ol2025">Challenge</a></td></tr>
+        <tr><td>MASEO</td><td>Research prototype</td><td>Competency questions → ontology</td><td>Multi-agent generation with recorded rationales for generated entities</td><td>Research-oriented; inspect maturity before production adoption</td><td><a href="https://github.com/oeg-upm/maseo">GitHub</a></td></tr>
+        <tr><td>OntoGPT</td><td>Python library</td><td>Text → grounded ABox</td><td>Schema-constrained extraction and grounding terms in existing ontologies</td><td>Primarily ontology-guided extraction, not full TBox induction</td><td><a href="https://github.com/monarch-initiative/ontogpt">GitHub</a></td></tr>
+        <tr><td>OntoLearner</td><td>Python library</td><td>Loading, learning, prediction, evaluation</td><td>Experimenting with modular ontology-learning tasks and models</td><td>Verify task and domain coverage against your intended ontology</td><td><a href="https://github.com/sciknoworg/OntoLearner">GitHub</a></td></tr>
+        <tr><td>Automatic KG Creation with LLMs</td><td>Reference pipeline</td><td>CQs → TBox → ABox → evaluation</td><td>Studying an end-to-end experimental workflow with limited expert involvement</td><td>Treat as a research baseline, not a production control framework</td><td><a href="https://github.com/fusion-jena/automatic-KG-creation-with-LLM">GitHub</a></td></tr>
+        <tr><td>OntoGenix</td><td>Application/prototype</td><td>CSV → OWL + RML</td><td>Bootstrapping semantic models and mappings from tabular data</td><td>Narrower, CSV-centered use case; requires model/API configuration</td><td><a href="https://github.com/tecnomod-um/OntoGenix">GitHub</a></td></tr>
+        <tr><td>CQ2Onto</td><td>Benchmark</td><td>Competency questions → OWL</td><td>Evaluating generated TBoxes against CQ-aligned gold ontologies</td><td>Gold alignment may not capture every valid alternative conceptualization</td><td><a href="https://github.com/oeg-upm/cq4oe-benchmark">GitHub</a></td></tr>
+        <tr><td>Text2KGBench</td><td>Benchmark</td><td>Ontology-guided text → ABox/KG</td><td>Measuring fact extraction constrained by an existing ontology</td><td>Evaluates KG population rather than schema generation</td><td><a href="https://github.com/cenguix/Text2KGBench">GitHub</a></td></tr>
+        <tr><td>LLM-KG-Bench: How Well Do LLMs Speak Turtle?</td><td>Benchmark + paper</td><td>RDF/Turtle parsing and generation</td><td>Testing whether a model reliably understands and emits RDF serializations</td><td>Syntax success does not establish semantic or domain correctness</td><td><a href="https://arxiv.org/abs/2309.17122">Paper</a></td></tr>
+        <tr><td>OWL 2 Primer</td><td>Standard primer</td><td>Formal modeling</td><td>Learning the constructs and semantics an LLM must emit</td><td>OWL’s open-world semantics differ from database validation</td><td><a href="https://www.w3.org/TR/owl2-primer/">W3C</a></td></tr>
+        <tr><td>SHACL</td><td>W3C standard</td><td>Constraint validation</td><td>Deterministically validating RDF instance graphs against explicit shapes</td><td>Complements OWL reasoning; it is not a substitute</td><td><a href="https://www.w3.org/TR/shacl/">W3C</a></td></tr>
+        <tr><td>Protégé + HermiT</td><td>Editor + reasoner</td><td>Inspection and logical validation</td><td>Reviewing and classifying generated OWL; finding inconsistent or unsatisfiable classes</td><td>Interactive tooling should be complemented by automated CI</td><td><a href="https://protege.stanford.edu/">Protégé</a> · <a href="https://protegeproject.github.io/protege/getting-started/">Guide</a></td></tr>
+        <tr><td>ROBOT</td><td>CLI/library</td><td>Automated QA and release</td><td>Reproducible reasoning, reports, diffs, merges, queries, and CI</td><td>Optimized around OBO/biomedical workflows, though broadly useful</td><td><a href="https://robot.obolibrary.org/">Documentation</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <h2>Recommended prototype stack</h2>
+  <section class="table-wrap stack" aria-label="Recommended prototype stack">
+    <table>
+      <thead><tr><th>Layer</th><th>Recommended approach</th></tr></thead>
+      <tbody>
+        <tr><td>Requirements</td><td>Versioned user stories, domain documents, and 10–20 competency questions</td></tr>
+        <tr><td>Generation</td><td>NeOn-GPT-style staged workflow plus Ontogenia/CQ-by-CQ incremental generation</td></tr>
+        <tr><td>Representation</td><td>OWL 2 serialized as Turtle; persistent IRIs and explicit provenance</td></tr>
+        <tr><td>Deterministic gates</td><td>RDF parser, OWL profile checks, HermiT reasoning, SHACL validation, and SPARQL competency tests</td></tr>
+        <tr><td>Governance</td><td>MASEO-style rationales, confidence/evidence per proposal, human approval, and versioned diffs</td></tr>
+        <tr><td>Evaluation</td><td>Syntactic validity, logical consistency, CQ answerability, domain coverage, reuse/alignment, redundancy, stability, and provenance completeness</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <h2>Suggested workflow</h2>
+  <section class="workflow">
+    <ol>
+      <li>Assemble a representative corpus and identify existing ontologies to reuse.</li>
+      <li>Write user stories and competency questions before generating classes.</li>
+      <li>Extract candidate terms, definitions, taxonomic relations, and non-taxonomic relations as separate stages.</li>
+      <li>Generate a versioned OWL/Turtle draft rather than allowing direct edits to the production ontology.</li>
+      <li>Run parsing, OWL reasoning, SHACL validation, and SPARQL competency-question tests.</li>
+      <li>Present proposed changes, evidence, confidence, and diffs for domain-expert review.</li>
+      <li>Release only validated and approved changes; feed reviewer decisions into the next proposal cycle.</li>
+    </ol>
+  </section>
+  <p class="rule"><strong>Practical rule:</strong> let the LLM propose ontology changes, but allow only deterministic checks and reviewable approvals to modify the production ontology.</p>
+</main>
+</body>
+</html>
