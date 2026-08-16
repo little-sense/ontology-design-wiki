@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "topics": [
+    {"id": "TOP-foundations", "label": "Foundations", "parent_id": null},
+    {"id": "TOP-scope", "label": "Scope and requirements", "parent_id": "TOP-foundations"},
+    {"id": "TOP-modeling", "label": "Conceptual modeling", "parent_id": "TOP-foundations"},
+    {"id": "TOP-representation", "label": "Representation", "parent_id": "TOP-foundations"},
+    {"id": "TOP-workflow", "label": "Engineering workflow", "parent_id": null},
+    {"id": "TOP-quality", "label": "Quality assurance", "parent_id": null},
+    {"id": "TOP-governance", "label": "Governance", "parent_id": "TOP-quality"},
+    {"id": "TOP-reasoning", "label": "Reasoning and validation", "parent_id": "TOP-quality"},
+    {"id": "TOP-llm", "label": "LLM-assisted engineering", "parent_id": null},
+    {"id": "TOP-evaluation", "label": "Evaluation", "parent_id": "TOP-llm"},
+    {"id": "TOP-methods", "label": "Methods", "parent_id": null},
+    {"id": "TOP-literature", "label": "Literature", "parent_id": null},
+    {"id": "TOP-reference", "label": "Reference", "parent_id": null},
+    {"id": "TOP-knowledge-system", "label": "Knowledge-system operations", "parent_id": null},
+    {"id": "TOP-local-context", "label": "Local context adaptation", "parent_id": "TOP-knowledge-system"}
+  ]
+}

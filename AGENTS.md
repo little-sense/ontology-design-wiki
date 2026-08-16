@@ -19,6 +19,13 @@ demo.
 - `wiki/sources/`: one page per source.
 - `wiki/entities/`, `wiki/concepts/`, `wiki/claims/`, `wiki/questions/`,
   `wiki/synthesis/`: maintained knowledge pages.
+- `data/`: machine-readable taxonomy and canonical-page catalog.
+- `research/source-registry.json`: stable provenance, authority,
+  applicability, and freshness metadata for immutable sources.
+- `schemas/`: validation contracts for governed knowledge data.
+- `profiles/`: local-context examples; they do not become policy automatically.
+- Repository-root HTML and `publication-manifest.json`: generated output;
+  never edit these by hand.
 
 ## Operating Rules
 
@@ -32,6 +39,12 @@ demo.
 - Every source-derived statement should cite a source page with a wiki link.
 - `wiki/log.md` is append-only; do not rewrite prior entries.
 - Re-run `llm-wiki lint` after meaningful wiki edits.
+- Treat `wiki/` as staging and `docs/` as canonical reviewed guidance.
+  Extraction and model output are proposals, not approvals.
+- Keep stable `SRC-...`, `TOP-...`, and `KB-...` identifiers; never recycle
+  them.
+- Update the source registry and catalog with relevant changes, then run the
+  knowledge, retrieval, publication-drift, and site checks.
 
 ## Workflows
 

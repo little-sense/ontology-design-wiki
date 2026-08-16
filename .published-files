@@ -43,6 +43,9 @@ assets/stylesheets/main.ec1eaa64.min.css
 assets/stylesheets/main.ec1eaa64.min.css.map
 assets/stylesheets/palette.ab4e12ef.min.css
 assets/stylesheets/palette.ab4e12ef.min.css.map
+backlog/phase-002-knowledge-system-hardening-backlog/index.html
+deliverables-status/phase-002-knowledge-system-hardening-status/index.html
+demos/phase-002-knowledge-system-hardening-demo/index.html
 foundations/conceptual-modeling/index.html
 foundations/representation-choices/index.html
 foundations/scope-and-competency-questions/index.html
@@ -59,6 +62,12 @@ llm-assisted/index.html
 methods/foundational-methods/index.html
 methods/index.html
 methods/llm-research-systems/index.html
+phases/phase-002-knowledge-system-hardening-engineering-requirements/index.html
+process/conflicts-and-supersession/index.html
+process/contributing-and-review/index.html
+process/knowledge-lifecycle/index.html
+process/local-context-rendering/index.html
+publication-manifest.json
 quality/index.html
 quality/reasoning-shacl-tests/index.html
 quality/review-and-governance/index.html

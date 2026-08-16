@@ -25,6 +25,12 @@ be an explicit operation accompanied by an updated hash and ingest review.
 
 ## SHA-256 Inventory
 
+The machine-readable authority for these records is
+`research/source-registry.json`. In addition to the hashes shown here, it assigns stable
+source IDs and records authority, applicability, license notes, freshness, ownership,
+topics, and known conflicts. `scripts/validate-knowledge.py` checks the registry against
+the immutable files.
+
 ```text
 10baa0da4acc1894dff6963ae924436bf7f7bc37891cd646cc72409f0fb6e42a  references/ontology_design_resources_agent_access.md
 288230eedd57be087143c36981f644d2007483e61e19d15efeedc2ae7ea3fa15  references/GuarinoWeltyOntoCleanv3.pdf

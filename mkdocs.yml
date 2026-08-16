@@ -114,6 +114,11 @@ nav:
       - Checklists: reference/checklists.md
       - Source and Access Policy: reference/source-policy.md
       - Tags: reference/tags.md
+  - Knowledge Process:
+      - Knowledge Lifecycle: process/knowledge-lifecycle.md
+      - Contributing and Review: process/contributing-and-review.md
+      - Conflicts and Supersession: process/conflicts-and-supersession.md
+      - Local Context Rendering: process/local-context-rendering.md
   - Publication Design:
       - Product Requirements: specs/product-requirements.md
       - Technical Specification: specs/technical-specification.md
@@ -123,3 +128,7 @@ nav:
       - Delivery Status: specs/delivery-status.md
       - Source Inventory: source-inventory.md
       - Documentation Tooling: installed-software.md
+      - Phase 002 Requirements: phases/phase-002-knowledge-system-hardening-engineering-requirements.md
+      - Phase 002 Backlog: backlog/phase-002-knowledge-system-hardening-backlog.md
+      - Phase 002 Demo: demos/phase-002-knowledge-system-hardening-demo.md
+      - Phase 002 Status: deliverables-status/phase-002-knowledge-system-hardening-status.md

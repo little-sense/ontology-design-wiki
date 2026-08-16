@@ -9,6 +9,9 @@ cleanup() {
 trap cleanup EXIT
 
 cd "$ROOT"
+python3 scripts/validate-knowledge.py
+python3 scripts/evaluate-retrieval.py
+python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m mkdocs build --strict --site-dir "$STAGE"
 python3 scripts/check-site.py "$STAGE"
 test -s "$STAGE/index.html"
@@ -36,4 +39,3 @@ with socketserver.TCPServer(("127.0.0.1", 0), handler) as server:
     server.shutdown()
 print("Local HTTP smoke checks passed.")
 PY
-

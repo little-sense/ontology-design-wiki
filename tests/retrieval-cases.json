@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "metric": "recall@5",
+  "minimum_recall": 1.0,
+  "cases": [
+    {"id":"RET-001","query":"how do I write competency questions and control ontology scope","expected_routes":["/foundations/scope-and-competency-questions/"]},
+    {"id":"RET-002","query":"distinguish roles from rigid kinds using OntoClean taxonomy","expected_routes":["/quality/taxonomy-and-ontoclean/"]},
+    {"id":"RET-003","query":"difference between OWL reasoning SHACL validation and tests","expected_routes":["/quality/reasoning-shacl-tests/"]},
+    {"id":"RET-004","query":"LLM generated Turtle syntax parse hallucination failure","expected_routes":["/llm-assisted/failure-modes/"]},
+    {"id":"RET-005","query":"human approval review ownership and ontology governance","expected_routes":["/quality/review-and-governance/"]},
+    {"id":"RET-006","query":"benchmark evaluation metrics for LLM ontology generation","expected_routes":["/llm-assisted/evaluation/"]},
+    {"id":"RET-007","query":"release version identifiers deprecation migration maintenance","expected_routes":["/workflow/release-and-maintain/"]},
+    {"id":"RET-008","query":"checklist for starting a first ontology project","expected_routes":["/start/first-project/"]}
+  ]
+}
