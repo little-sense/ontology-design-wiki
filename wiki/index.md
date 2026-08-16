@@ -35,7 +35,7 @@ _No pages yet._
 
 ## Synthesis Pages
 
-_No pages yet._
+- [[synthesis/lessons-from-large-knowledge-base-engineering]] - Modern lessons from the recovered Lenat–Guha text.
 
 ## Open Questions
 

@@ -29,7 +29,7 @@ extractions and ingestion history remain under `.llm_wiki/` and `wiki/`.
 | `llm-ontology-development-resources.html` | HTML form of same inventory | Duplicate-format provenance only |
 | `ontology_design_resources_agent_access.md` | Foundational source/access inventory | Source selection and access policy |
 | `ontology_design_resources_agent_access.html` | HTML form of same inventory | Duplicate-format provenance only |
-| `building-large-knowledge-based-systems-lenat-guha.pdf` | Legacy knowledge systems source | **Partial extraction; not used for detailed claims** |
+| `building-large-knowledge-based-systems-lenat-guha.pdf` | Large knowledge-base engineering and Cyc | **Recovered 145,847 words from 399/408 pages; reviewed with explicit gaps** |
 
 The exact hashes and exclusions are recorded in the repository's
 [`docs/source-inventory.md`](https://github.com/little-sense/ontology-design-wiki/blob/main/docs/source-inventory.md).
@@ -39,4 +39,3 @@ The exact hashes and exclusions are recorded in the repository's
 - [Foundational Sources](foundational-sources.md)
 - [LLM and Automation Sources](llm-sources.md)
 - [Source and Access Policy](../reference/source-policy.md)
-

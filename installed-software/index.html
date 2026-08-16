@@ -1328,6 +1328,8 @@
       
         
       
+        
+      
     
     
     
@@ -1397,6 +1399,34 @@
     
   
     Foundational Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/large-knowledge-base-engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Large Knowledge-Base Engineering
   
 
     
@@ -2339,6 +2369,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#pymupdf-recovery-tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PyMuPDF Recovery Tool
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2504,6 +2545,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#pymupdf-recovery-tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PyMuPDF Recovery Tool
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2541,6 +2593,19 @@
 <li>Cleanup: uninstall with
   <code>python3 -m pip uninstall mkdocs mkdocs-material</code>; transitive packages may be
   shared and are not removed automatically.</li>
+</ul>
+<h2 id="pymupdf-recovery-tool">PyMuPDF Recovery Tool<a class="headerlink" href="#pymupdf-recovery-tool" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Package: PyMuPDF 1.28.2 (MuPDF 1.28.2).</li>
+<li>Install command: <code>python3 -m venv .cache/pdf-recovery-venv &amp;&amp; .cache/pdf-recovery-venv/bin/python -m pip install 'pymupdf==1.28.2'</code>.</li>
+<li>Reason: recover text page by page from the truncated Lenat–Guha PDF using
+  MuPDF's tolerant cross-reference repair.</li>
+<li>Scope: research recovery only; it is not a site runtime or build dependency.</li>
+<li>Reproducibility: run <code>scripts/recover-pdf-text.py</code> with the recovery virtual
+  environment. Keep recovered full text under ignored <code>.cache/</code>; publish only
+  provenance, coverage measurements, and reviewed synthesis.</li>
+<li>Cleanup: delete <code>.cache/pdf-recovery-venv/</code> and other recovery outputs under
+  <code>.cache/</code>.</li>
 </ul>
 
 

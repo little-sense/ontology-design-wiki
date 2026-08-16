@@ -104,6 +104,7 @@ nav:
   - Methods:
       - Method Comparison: methods/index.md
       - Foundational Methods: methods/foundational-methods.md
+      - Large Knowledge-Base Engineering: methods/large-knowledge-base-engineering.md
       - LLM Research Systems: methods/llm-research-systems.md
   - Literature:
       - Corpus Guide: literature/index.md

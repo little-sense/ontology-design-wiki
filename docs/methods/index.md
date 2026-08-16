@@ -19,8 +19,11 @@ mechanically.
 | LLMs4OL | Separately measurable term typing, taxonomy, and relation tasks | Not end-to-end governance or release management |
 | NeOn-GPT | Staged prompt workflow from domain description to Turtle and validation | Logical validity may coexist with semantic shallowness |
 | CQ-driven generation | Requirements-linked incremental ontology modules and evaluation | Quality depends on CQs, merging, model, and review |
+| Cyc large-KB engineering | Semantic convergence, representation policy, and entry-time controls | Historical architecture; damaged local copy has explicit recovery limits |
 
 Use the [foundational methods](foundational-methods.md) to structure the product
 lifecycle and [LLM research systems](llm-research-systems.md) to choose bounded
 assistance tasks.
 
+For scale-specific lessons, read
+[Lessons from Building Large Knowledge-Based Systems](large-knowledge-base-engineering.md).

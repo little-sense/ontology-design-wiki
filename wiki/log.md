@@ -154,3 +154,10 @@
   - None
 - Warnings:
   - None
+
+## [2026-08-16 19:30] recovery | Building Large Knowledge Based Systems Lenat Guha
+
+- Source remained immutable; MuPDF repair recovered 145,847 words from 399/408 pages.
+- Full recovered text retained locally under ignored `.cache/`; only reviewed synthesis was promoted.
+- Updated [[sources/building-large-knowledge-based-systems-lenat-guha-c5e7f7a4]].
+- Added [[synthesis/lessons-from-large-knowledge-base-engineering]].

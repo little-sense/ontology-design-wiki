@@ -84,9 +84,21 @@ agent-friendly canonical materials.
 
 [Local Markdown](https://github.com/little-sense/ontology-design-wiki/blob/main/references/ontology_design_resources_agent_access.md)
 
-## Partial legacy source
+## Building Large Knowledge-Based Systems
 
-`building-large-knowledge-based-systems-lenat-guha.pdf` could not be fully
-extracted (`Stream has ended unexpectedly`). It remains preserved with `partial`
-status for provenance but does not support detailed claims in this edition.
+Douglas Lenat and R. V. Guha report on the Cyc project's effort to encode broad
+common-sense knowledge, develop a global ontology, and support multiple knowledge
+editors. The most transferable material concerns brittleness, semantic convergence,
+representation choices, duplicate detection, edit-time constraint checking, and
+common knowledge-entry mistakes.
 
+**Editorial use:** large-scale ontology governance, class/instance distinctions,
+representation economics, tooling, and LLM guardrails.
+
+**Recovery limitation:** the local PDF is truncated. MuPDF repair recovered
+145,847 words from 399 of 408 page slots, including the preface and all principal
+chapter ranges, but nine pages are empty and some pages are noisy. Detailed use
+must preserve that uncertainty and should be verified against a complete copy
+when exactness matters.
+
+[Reviewed synthesis](../methods/large-knowledge-base-engineering.md)
