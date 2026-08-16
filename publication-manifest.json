@@ -48,7 +48,7 @@
     "backlog/phase-002-knowledge-system-hardening-backlog/index.html": "027d1711ef1275bfa8ab8290368e5c2453939e3d4740cd6ee0fe84c07c134fc2",
     "backlog/phase-003-contextual-ontology-workspace-backlog/index.html": "c7f6e701899b9f90c75122198c0caf2afd18483348b84cffadbf2ee4d77102e6",
     "deliverables-status/phase-002-knowledge-system-hardening-status/index.html": "29f81437e0dc7268716488f58773912d13e9b692168def605d41cf6ee1516bd4",
-    "deliverables-status/phase-003-contextual-ontology-workspace-status/index.html": "b8e0516c51e1d3e63cd60ed1cf35fdf76f225eb016163d5c07fe4d47e3e77a88",
+    "deliverables-status/phase-003-contextual-ontology-workspace-status/index.html": "b6fec45daf322befcc161d7bed8be8d87cf68c90447e745648c2b66220cca68e",
     "demos/phase-002-knowledge-system-hardening-demo/index.html": "1cfd1dd7372d594f16093147befbc64f9fe590ae52156f53167a832bda78bf22",
     "demos/phase-003-contextual-ontology-workspace-demo/index.html": "6c75efe45f0eac6e603ad5a6b62208a14ae239c4d5dd935fe1b3593ab2fe5193",
     "foundations/conceptual-modeling/index.html": "7eb21040dc8deab010affeffe96cc2b7ec9147410703d546275846a9a85598a3",
@@ -84,7 +84,7 @@
     "reference/source-policy/index.html": "64872987920f94a10857be77966a057aa6cb526e92bc016d030cb9b0f9bc2759",
     "reference/tags/index.html": "15dc5dbdccab9d957abbde82bd0591c78e3e4808ec848b64e5777ae533f5d84f",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
-    "search/search_index.json": "ed912963c0863fb2ded2d6150a9649f41a1a1660df1360eb4fee7770c607fc9b",
+    "search/search_index.json": "e14b0b0587c7ef9d657208efe75f6d550f7586208fd8f20fe129109a64f5dec1",
     "sitemap.xml": "d729576d9fd6afba36b58148faccb21126b9f1bf0dd980954faf62986594b467",
     "sitemap.xml.gz": "2866b6d6e5f14f00d3cfbf2c2f75d65d7f3940e3f9f4a38ebeda7dbe7c474951",
     "source-inventory/index.html": "c8b77852f97a8b4bf47702b3be77a356b18782a57042521b95ee0c290ad3d10a",
@@ -109,6 +109,6 @@
     "publisher": "scripts/publish-root.py@1"
   },
   "schema_version": "1.0",
-  "source_input_sha256": "9587af6609d3159970288dbc3f9d053cdecfe7d3a4a443509c67b0612e7d941b",
-  "source_revision": "e5e6cce5bc581bba731ba4664e4a03e51b46ae2a"
+  "source_input_sha256": "b7b9495498d8950849906736a5ee107d495fce8bb09ebc06806291114f2cbbdd",
+  "source_revision": "29938da10e6012e2d954ea6d7ff1530e1dea4464"
 }

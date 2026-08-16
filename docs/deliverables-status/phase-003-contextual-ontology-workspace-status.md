@@ -77,5 +77,5 @@ selecting storage or UI technologies.
 
 ### Version Record
 
-- Commit hash: pending documentation validation and commit
+- Planning commit: `29938da` (`Document contextual ontology workspace plan`)
 - Label or tag: none planned
