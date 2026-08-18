@@ -16,6 +16,7 @@
     {"id": "TOP-reference", "label": "Reference", "parent_id": null},
     {"id": "TOP-knowledge-system", "label": "Knowledge-system operations", "parent_id": null},
     {"id": "TOP-local-context", "label": "Local context adaptation", "parent_id": "TOP-knowledge-system"},
-    {"id": "TOP-tooling", "label": "Ontology tooling", "parent_id": "TOP-knowledge-system"}
+    {"id": "TOP-tooling", "label": "Ontology tooling", "parent_id": "TOP-knowledge-system"},
+    {"id": "TOP-human-understanding", "label": "Human understanding and findability", "parent_id": "TOP-foundations"}
   ]
 }

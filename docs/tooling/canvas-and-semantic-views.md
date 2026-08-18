@@ -28,6 +28,11 @@ At minimum, a reviewer should be able to:
 - compare two revisions;
 - identify owner and review status.
 
+The canvas should also establish a sense of place for users who arrive through a
+deep link: show the active microtheory, view scope, organizing principle, nearby
+alternatives, and routes back to broader context. Offer audience-specific saved
+views instead of forcing every role through one universal graph.
+
 ## Prefer read-first interaction
 
 Begin with a generated static application or local server over a stable graph

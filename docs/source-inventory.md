@@ -10,8 +10,8 @@ description: Provenance, hashes, selection policy, and exclusions for the local 
 This phase snapshots the supported, top-level research and resource files from
 `/code/repos/references/`. Files below `ref_repos/` are excluded because they
 are a large third-party implementation/dataset corpus that needs a separate
-licensing and relevance review. Top-level EPUB files are excluded because
-`llm_wiki` V1 does not support EPUB extraction.
+licensing and relevance review. One user-selected EPUB from `/code/references/`
+is included after adding deterministic package-spine extraction to `llm_wiki`.
 
 The files under `references/` are immutable inputs. Refreshing a snapshot must
 be an explicit operation accompanied by an updated hash and ingest review.
@@ -20,9 +20,10 @@ be an explicit operation accompanied by an updated hash and ingest review.
 
 - Snapshot source: `/code/repos/references/`
 - Additional user-supplied source: `/code/references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf`
-- Snapshot date: 2026-08-16
-- Selected files: 15
-- Supported types: PDF, HTML, Markdown
+- Additional user-supplied source: `/code/references/Information-Architecture.epub`
+- Snapshot dates: 2026-08-16 and 2026-08-18
+- Selected files: 16
+- Supported types: PDF, HTML, Markdown, EPUB
 
 ## SHA-256 Inventory
 
@@ -33,6 +34,7 @@ topics, and known conflicts. `scripts/validate-knowledge.py` checks the registry
 the immutable files.
 
 ```text
+490c97650bd08cba50b992406e48575e1f3c84488aa7f84e8bc0bf4b70fb4240  references/Information-Architecture.epub
 579731f14bd9dab0b326b1d1a54a04f1b5c927933a88c869f057e5216058c881  references/Getting-from-Generative-AI-to-Trustworthy-AI-What-LLMs-might-learn-from-Cyc.pdf
 10baa0da4acc1894dff6963ae924436bf7f7bc37891cd646cc72409f0fb6e42a  references/ontology_design_resources_agent_access.md
 288230eedd57be087143c36981f644d2007483e61e19d15efeedc2ae7ea3fa15  references/GuarinoWeltyOntoCleanv3.pdf
@@ -56,3 +58,10 @@ ffa4b4476a1f95a5572e741c7a7cafb0d7793d2139c5268c8b4071c45906459e  references/ont
 - `handbook-on-ontologies.epub`
 - `semantic-web-for-the-working-ontologist.epub`
 - `ref_repos/` and all nested datasets and implementation repositories
+
+## EPUB Extraction Evidence
+
+`Information-Architecture.epub` is a valid 2015 EPUB package. Deterministic
+ingestion followed the OPF spine and recovered 114,341 words from 26 readable
+sections with no warnings. The complete extraction remains under
+`.llm_wiki/extracted/`; only reviewed synthesis is published.

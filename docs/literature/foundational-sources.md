@@ -102,3 +102,23 @@ must preserve that uncertainty and should be verified against a complete copy
 when exactness matters.
 
 [Reviewed synthesis](../methods/large-knowledge-base-engineering.md)
+
+## Information Architecture and Human Understanding
+
+Louis Rosenfeld, Peter Morville, and Jorge Arango frame information architecture
+as designing information environments for findability and understandability.
+Across 13 chapters, the fourth edition connects user and content research to
+organization, labeling, navigation, search, controlled vocabulary, metadata,
+strategy, and audience-specific documentation.
+
+**Editorial use:** design the human-facing architecture around an ontology:
+multiple access paths, audience language, placemaking on deep concept pages,
+facets, search behavior, user research, and multiple semantic views.
+
+**Transfer limitation:** this is practitioner guidance for information-rich
+digital environments, not an ontology formalization method or empirical proof.
+Navigation structures and labels must remain distinct from formal subclass
+semantics and stable identity.
+
+[Reviewed synthesis](../foundations/designing-for-human-understanding.md) ·
+[Local EPUB](https://github.com/little-sense/ontology-design-wiki/blob/main/references/Information-Architecture.epub)

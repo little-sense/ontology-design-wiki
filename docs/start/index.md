@@ -57,4 +57,4 @@ same requirements and quality loop remains mandatory. See the
 4. Follow the [end-to-end lifecycle](../workflow/index.md).
 5. Apply the [quality model](../quality/index.md).
 6. Add LLM assistance only through the [controlled architecture](../llm-assisted/controlled-architecture.md).
-
+7. Design and test the [human information architecture](../foundations/designing-for-human-understanding.md).

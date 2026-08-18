@@ -46,13 +46,17 @@ assets/stylesheets/palette.ab4e12ef.min.css.map
 backlog/phase-002-knowledge-system-hardening-backlog/index.html
 backlog/phase-003-contextual-ontology-workspace-backlog/index.html
 backlog/phase-004-tooling-knowledge-audit-backlog/index.html
+backlog/phase-005-human-understandable-ontology-backlog/index.html
 deliverables-status/phase-002-knowledge-system-hardening-status/index.html
 deliverables-status/phase-003-contextual-ontology-workspace-status/index.html
 deliverables-status/phase-004-tooling-knowledge-audit-status/index.html
+deliverables-status/phase-005-human-understandable-ontology-status/index.html
 demos/phase-002-knowledge-system-hardening-demo/index.html
 demos/phase-003-contextual-ontology-workspace-demo/index.html
 demos/phase-004-tooling-knowledge-audit-demo/index.html
+demos/phase-005-human-understandable-ontology-demo/index.html
 foundations/conceptual-modeling/index.html
+foundations/designing-for-human-understanding/index.html
 foundations/representation-choices/index.html
 foundations/scope-and-competency-questions/index.html
 foundations/what-is-an-ontology/index.html
@@ -73,6 +77,7 @@ methods/llm-research-systems/index.html
 phases/phase-002-knowledge-system-hardening-engineering-requirements/index.html
 phases/phase-003-contextual-ontology-workspace-engineering-requirements/index.html
 phases/phase-004-tooling-knowledge-audit-engineering-requirements/index.html
+phases/phase-005-human-understandable-ontology-engineering-requirements/index.html
 process/conflicts-and-supersession/index.html
 process/contributing-and-review/index.html
 process/knowledge-lifecycle/index.html

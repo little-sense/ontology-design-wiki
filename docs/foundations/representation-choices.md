@@ -47,3 +47,11 @@ inference, SHACL for data-quality gates, SPARQL for competency tests, and prose
 definitions for human review. Document which layer owns each rule so failures
 are interpretable.
 
+## Distinguish semantic and presentation representations
+
+Navigation trees, faceted filters, search indexes, diagrams, and generated concept
+pages are views of the ontology. They may group or order concepts differently for
+an audience, but those choices must not create subclass semantics or change stable
+identity. Keep preferred labels and aliases connected to formal IDs, and expose
+the view's scope. See
+[Designing Ontologies for Human Understanding](designing-for-human-understanding.md).

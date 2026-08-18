@@ -2,250 +2,270 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/installed-software/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/source-inventory/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/backlog/phase-002-knowledge-system-hardening-backlog/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/backlog/phase-003-contextual-ontology-workspace-backlog/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/backlog/phase-004-tooling-knowledge-audit-backlog/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/backlog/phase-005-human-understandable-ontology-backlog/</loc>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-002-knowledge-system-hardening-status/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-003-contextual-ontology-workspace-status/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-004-tooling-knowledge-audit-status/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-005-human-understandable-ontology-status/</loc>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-002-knowledge-system-hardening-demo/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-003-contextual-ontology-workspace-demo/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-004-tooling-knowledge-audit-demo/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-005-human-understandable-ontology-demo/</loc>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/foundations/conceptual-modeling/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/foundations/designing-for-human-understanding/</loc>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/foundations/representation-choices/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/foundations/scope-and-competency-questions/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/foundations/what-is-an-ontology/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/literature/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/literature/foundational-sources/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/literature/llm-sources/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/llm-assisted/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/llm-assisted/controlled-architecture/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/llm-assisted/evaluation/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/llm-assisted/failure-modes/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/llm-assisted/trustworthy-hybrid-ai/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/methods/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/methods/foundational-methods/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/methods/large-knowledge-base-engineering/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/methods/llm-research-systems/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-002-knowledge-system-hardening-engineering-requirements/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-003-contextual-ontology-workspace-engineering-requirements/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-004-tooling-knowledge-audit-engineering-requirements/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-005-human-understandable-ontology-engineering-requirements/</loc>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/process/conflicts-and-supersession/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/process/contributing-and-review/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/process/knowledge-lifecycle/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/process/local-context-rendering/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/quality/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/quality/reasoning-shacl-tests/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/quality/review-and-governance/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/quality/taxonomy-and-ontoclean/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/reference/checklists/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/reference/glossary/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/reference/source-policy/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/reference/tags/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/contextual-ontology-workspace/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/delivery-status/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/demo/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/editorial-specification/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/multi-phase-plan/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/product-requirements/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/specs/technical-specification/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/start/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/start/first-project/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/tooling/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/tooling/canvas-and-semantic-views/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/tooling/code-evidence-and-grounding/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/tooling/development-and-evaluation/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/tooling/knowledge-contracts/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/tooling/proposal-review-and-agent-interfaces/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/workflow/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/workflow/formalize-and-implement/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/workflow/release-and-maintain/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/workflow/requirements-to-model/</loc>
-         <lastmod>2026-08-16</lastmod>
+         <lastmod>2026-08-18</lastmod>
     </url>
 </urlset>

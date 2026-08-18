@@ -179,3 +179,22 @@
 - Updated [[sources/getting-from-generative-ai-to-trustworthy-ai-what-llms-might-learn-from-cyc-14a4c694]].
 - Added [[synthesis/trustworthy-hybrid-ai-requirements]].
 - Promoted reviewed guidance with explicit position-paper and self-report limits.
+## [2026-08-18 03:11] ingest | Information Architecture: For the Web and Beyond
+
+- Source: `references/Information-Architecture.epub`
+- Source ID: `f67df41225cd4ddb`
+- Status: success
+- Pages created:
+  - [[sources/information-architecture-for-the-web-and-beyond-f67df412]]
+- Pages updated:
+  - None
+- Warnings:
+  - None
+
+## [2026-08-18 03:20] synthesis | Information Architecture for Human-Understandable Ontologies
+
+- Read the complete 114,341-word deterministic EPUB extraction across all 26 spine sections.
+- Updated [[sources/information-architecture-for-the-web-and-beyond-f67df412]].
+- Added [[synthesis/information-architecture-for-human-understandable-ontologies]].
+- Promoted reviewed guidance on findability, understandability, organization,
+  labeling, navigation, search, controlled vocabulary, research, and documentation.

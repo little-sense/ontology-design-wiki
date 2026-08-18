@@ -56,3 +56,10 @@ be the same thing, whether an entity can stop satisfying a class while remaining
 the same entity, and whether subclass statements hold necessarily or only
 typically. These questions expose hidden assumptions before formalization.
 
+## Design the human access layer too
+
+The formal hierarchy is not automatically the best navigation system. Record
+aliases, audience language, examples, microtheory, evidence, and nearby alternatives,
+then provide task, facet, search, and contextual paths to the same stable concept.
+Test whether representative users can find and explain it. See
+[Designing Ontologies for Human Understanding](designing-for-human-understanding.md).

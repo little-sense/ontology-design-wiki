@@ -86,6 +86,7 @@ nav:
       - Scope and Competency Questions: foundations/scope-and-competency-questions.md
       - Conceptual Modeling: foundations/conceptual-modeling.md
       - Representation Choices: foundations/representation-choices.md
+      - Designing for Human Understanding: foundations/designing-for-human-understanding.md
   - Workflow:
       - End-to-End Lifecycle: workflow/index.md
       - Requirements to Model: workflow/requirements-to-model.md
@@ -150,3 +151,7 @@ nav:
       - Phase 004 Backlog: backlog/phase-004-tooling-knowledge-audit-backlog.md
       - Phase 004 Demo: demos/phase-004-tooling-knowledge-audit-demo.md
       - Phase 004 Status: deliverables-status/phase-004-tooling-knowledge-audit-status.md
+      - Phase 005 Requirements: phases/phase-005-human-understandable-ontology-engineering-requirements.md
+      - Phase 005 Backlog: backlog/phase-005-human-understandable-ontology-backlog.md
+      - Phase 005 Demo: demos/phase-005-human-understandable-ontology-demo.md
+      - Phase 005 Status: deliverables-status/phase-005-human-understandable-ontology-status.md

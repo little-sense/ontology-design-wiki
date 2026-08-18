@@ -16,6 +16,8 @@
     {"id":"RET-011","query":"source code evidence grounding bundle microtheory included excluded context agent","expected_routes":["/tooling/code-evidence-and-grounding/"]},
     {"id":"RET-012","query":"proposal first MCP agent tools human review promotion capability","expected_routes":["/tooling/proposal-review-and-agent-interfaces/"]},
     {"id":"RET-013","query":"ontology canvas semantic view graph projection evidence relations","expected_routes":["/tooling/canvas-and-semantic-views/"]},
-    {"id":"RET-014","query":"test evaluate build contextual ontology toolchain end to end","expected_routes":["/tooling/development-and-evaluation/"]}
+    {"id":"RET-014","query":"test evaluate build contextual ontology toolchain end to end","expected_routes":["/tooling/development-and-evaluation/"]},
+    {"id":"RET-015","query":"make ontology understandable human labels navigation facets findability search card sorting","expected_routes":["/foundations/designing-for-human-understanding/"]},
+    {"id":"RET-016","query":"difference formal subclass hierarchy and user navigation hierarchy ontology","expected_routes":["/foundations/designing-for-human-understanding/"]}
   ]
 }

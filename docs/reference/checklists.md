@@ -21,6 +21,17 @@ tags: [reference, checklist, quality]
 - [ ] Relations have intended direction, domain, range, and temporal meaning.
 - [ ] Reuse decisions compare actual semantic commitments.
 
+## Human understanding gate
+
+- [ ] Each concept page establishes context even when reached directly from search.
+- [ ] Stable IDs carry identity while preferred labels and aliases serve audiences.
+- [ ] Formal hierarchy and navigation hierarchy are not silently conflated.
+- [ ] Hierarchy, facets, search, task guides, and contextual links converge on stable concepts.
+- [ ] Definitions include examples, exclusions, evidence, status, and nearby alternatives.
+- [ ] Search results explain why a concept matched and preserve its authority state.
+- [ ] Multiple views identify their audience, scope, and non-authoritative layout.
+- [ ] Representative users can find, distinguish, and explain concepts in task tests.
+
 ## Formal quality gate
 
 - [ ] All serializations parse.

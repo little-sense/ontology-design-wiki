@@ -84,6 +84,7 @@ useful proposal mechanisms but does not remove those responsibilities. See the
 | Start a small ontology | [First ontology project](start/first-project.md) |
 | Decide between SKOS, RDF, OWL, and SHACL | [Representation choices](foundations/representation-choices.md) |
 | Repair a confused class hierarchy | [Taxonomy and OntoClean](quality/taxonomy-and-ontoclean.md) |
+| Make an ontology findable and understandable to people | [Designing for human understanding](foundations/designing-for-human-understanding.md) |
 | Design CI quality gates | [Reasoning, SHACL, and tests](quality/reasoning-shacl-tests.md) |
 | Evaluate an ontology-generating LLM | [Evaluation framework](llm-assisted/evaluation.md) |
 | Compare ontology methods | [Method comparison](methods/index.md) |
@@ -92,7 +93,7 @@ useful proposal mechanisms but does not remove those responsibilities. See the
 
 ## Evidence and editorial status
 
-The site is an editorial synthesis of 15 locally preserved sources plus curated
+The site is an editorial synthesis of 16 locally preserved sources plus curated
 links to public standards and tools. Research claims link to literature notes;
 recommendations combine those sources with explicit engineering judgment. The
 raw ingestion record remains under `wiki/` and `.llm_wiki/`. Read the

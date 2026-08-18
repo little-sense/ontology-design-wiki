@@ -241,6 +241,22 @@
       "wiki_pages_touched": [
         "wiki/sources/guarinoweltyontocleanv3-f1d3ab21.md"
       ]
+    },
+    "f67df41225cd4ddb": {
+      "created_at": null,
+      "extraction_timestamp": "2026-08-18T03:11:44Z",
+      "extraction_warnings": [],
+      "file_size": 75159545,
+      "file_type": "epub",
+      "modified_at": null,
+      "original_path": "references/Information-Architecture.epub",
+      "processing_status": "success",
+      "sha256": "490c97650bd08cba50b992406e48575e1f3c84488aa7f84e8bc0bf4b70fb4240",
+      "source_id": "f67df41225cd4ddb",
+      "title": "Information Architecture: For the Web and Beyond",
+      "wiki_pages_touched": [
+        "wiki/sources/information-architecture-for-the-web-and-beyond-f67df412.md"
+      ]
     }
   },
   "version": 1
