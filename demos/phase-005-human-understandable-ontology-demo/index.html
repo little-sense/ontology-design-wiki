@@ -3336,9 +3336,25 @@ and evaluation. Follow the evidence link to the foundational source note and the
 chapter-by-chapter staging matrix.</p>
 <h2 id="expected-and-observed-behavior">Expected and Observed Behavior<a class="headerlink" href="#expected-and-observed-behavior" title="Permanent link">&para;</a></h2>
 <p>Expected: safe full EPUB extraction, explicit transfer limits, new canonical route,
-and retrieval for human-understanding queries. Observed extraction: 26 sections,
-114,341 words, all 13 chapters, and zero warnings. Remaining validation evidence
-is recorded at phase closeout.</p>
+and retrieval for human-understanding queries. Observed:</p>
+<ul>
+<li>Source and workspace hashes match
+  <code>490c97650bd08cba50b992406e48575e1f3c84488aa7f84e8bc0bf4b70fb4240</code>.</li>
+<li>Extraction recovered 26 sections and 114,341 words across every chapter with
+  zero warnings.</li>
+<li>Engine suite passed 13/13 tests, including EPUB spine order and path safety.</li>
+<li>Knowledge validation passed with 16 sources, 17 topics, 42 canonical pages,
+  and four schemas.</li>
+<li>Retrieval passed 16/16 cases at recall@5 1.0.</li>
+<li>Wiki lint reported zero issues.</li>
+<li>Strict generation published 118 files; the repeat build matched the 117-file
+  content manifest.</li>
+<li>Three site integration tests, local HTTP smoke, root validation, all engine
+  tests, and root e2e passed.</li>
+</ul>
+<p>Generated artifacts include the normalized extraction, reviewed staging pages,
+the <code>/foundations/designing-for-human-understanding/</code> route, search index, sitemap,
+and publication manifest.</p>
 <h2 id="known-gaps-and-requirement-mapping">Known Gaps and Requirement Mapping<a class="headerlink" href="#known-gaps-and-requirement-mapping" title="Permanent link">&para;</a></h2>
 <p>No user study was conducted; the page specifies methods and measures rather than
 claiming validated usability. HUA-001 maps to engine support, HUA-002 to source

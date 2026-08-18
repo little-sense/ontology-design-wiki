@@ -3404,7 +3404,7 @@
 <li>Preserved and ingested the complete Information Architecture source.</li>
 <li>Audited all 13 chapters and promoted a human-understandability synthesis.</li>
 <li>Added canonical design guidance and integrated it across the wiki.</li>
-<li>Mechanical validation and publication closeout are pending.</li>
+<li>All engine, knowledge, retrieval, lint, publication, HTTP, root, and e2e checks pass.</li>
 </ul>
 <h2 id="details">Details<a class="headerlink" href="#details" title="Permanent link">&para;</a></h2>
 <h3 id="completed-and-deferred-items">Completed and Deferred Items<a class="headerlink" href="#completed-and-deferred-items" title="Permanent link">&para;</a></h3>
@@ -3418,16 +3418,20 @@ BeautifulSoup/markdownify dependencies. Engine changes are isolated from its
 pre-existing dirty implementation work; wiki changes include evidence, metadata,
 reviewed docs, tests, and generated publication output.</p>
 <h3 id="tests-demo-and-video">Tests, Demo, and Video<a class="headerlink" href="#tests-demo-and-video" title="Permanent link">&para;</a></h3>
-<p>Focused EPUB and core tests pass. Full engine, knowledge, retrieval, lint, site,
-root, and e2e evidence will be recorded after final execution. Video is not
-applicable to this editorial/pipeline phase; extraction metrics and the built wiki
-are the direct demo artifacts.</p>
+<p>All 13 engine tests pass. Knowledge validation reports 16 sources, 17 topics, 42
+canonical pages, and four schemas. Retrieval passes 16/16 cases at recall@5 1.0.
+Wiki lint reports zero issues. Strict generation, publication drift, three site
+tests, HTTP smoke, root validation, and root e2e pass. Video is not applicable to
+this editorial/pipeline phase; extraction metrics, chapter matrix, and the built
+navigable wiki are the direct demo artifacts.</p>
 <h3 id="acceptance-risks-and-next-phase">Acceptance, Risks, and Next Phase<a class="headerlink" href="#acceptance-risks-and-next-phase" title="Permanent link">&para;</a></h3>
-<p>Content acceptance is complete; mechanical acceptance awaits validation. The key
-risk is conflating human navigation with formal semantics, which the guidance
-explicitly rejects. Next, apply the methods in a real concept-finding study.</p>
+<p>Content and mechanical acceptance are complete. The key risk is conflating human
+navigation with formal semantics, which the guidance explicitly rejects. Next,
+apply the methods in a real concept-finding study.</p>
 <h3 id="version-record">Version Record<a class="headerlink" href="#version-record" title="Permanent link">&para;</a></h3>
-<p>Commit hashes pending validation. No tag or push is planned.</p>
+<p>Engine commit: <code>b06e32c</code> (<code>Add deterministic EPUB extraction</code>).
+Wiki implementation commit: <code>e011f04</code> (<code>Apply information architecture to ontology design</code>).
+No tag or push is planned.</p>
 
 
 

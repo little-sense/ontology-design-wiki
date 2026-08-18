@@ -48,15 +48,15 @@
     "backlog/phase-002-knowledge-system-hardening-backlog/index.html": "a98835886afaeb88db40c9864ae3c104a90cde5922ba1f290a182d8ca67d01ac",
     "backlog/phase-003-contextual-ontology-workspace-backlog/index.html": "05214131fe7db36015329943cb2282aa6d495489af746e756b64a9c52cedd147",
     "backlog/phase-004-tooling-knowledge-audit-backlog/index.html": "984b62eb0b971f45df360dfae4304278f4cbd2afba30cb919dcf11b69f6959ae",
-    "backlog/phase-005-human-understandable-ontology-backlog/index.html": "b31ab52936e506b196b3e513e477e13f3234d2bb1fc4b640f13fd7d6996cf5c8",
+    "backlog/phase-005-human-understandable-ontology-backlog/index.html": "4f3adb7288895c2fdf1b020eae8247df27b1150f6dfae32875a49943f153d2d5",
     "deliverables-status/phase-002-knowledge-system-hardening-status/index.html": "a08e8e749b846aae29943064fda035b1448f7153a80d030f51ed22681f852642",
     "deliverables-status/phase-003-contextual-ontology-workspace-status/index.html": "30c22b11d824de1e59cbfaa5cf300f2cf4d7681db65650d4216c9a4fb625b9a7",
     "deliverables-status/phase-004-tooling-knowledge-audit-status/index.html": "fc82905fbe170754120940b19c48b508b831a7b8c53f552da2e128ff0d9e9da0",
-    "deliverables-status/phase-005-human-understandable-ontology-status/index.html": "795444827c4ad0eee4c42709a2df82c5a2b9c6c63b84ec2cc3700b45032d83bc",
+    "deliverables-status/phase-005-human-understandable-ontology-status/index.html": "fa6ef5e1dc4d538e9fc66f8bb18003bc2db22797cd4ec5f6b460a20e4dfd2cc7",
     "demos/phase-002-knowledge-system-hardening-demo/index.html": "2cce82e708d385f22f890760fd74f429cecff80cd6993605ec886cd323ac22a4",
     "demos/phase-003-contextual-ontology-workspace-demo/index.html": "dc1f736eb9c7654c48bf313d48fb38d0db7f7db1423be203f1b6aea86eabd6d2",
     "demos/phase-004-tooling-knowledge-audit-demo/index.html": "bf967110c155f4948c7198962cc235ecc01d1d4638bfc6a300212b4b8088161c",
-    "demos/phase-005-human-understandable-ontology-demo/index.html": "d632517a166de75eac9c26b0716a503a9d8406ef2a46651f3dc674a642c3e837",
+    "demos/phase-005-human-understandable-ontology-demo/index.html": "b3b289ced4e33175a0ab7249b1935ff6574550ee7f01e79b37bf1c5acf6ce7c6",
     "foundations/conceptual-modeling/index.html": "1ecb097714e1aa07df8330a0c89a5e81c6c8243eff9c8e301d0a1aae7aceb16b",
     "foundations/designing-for-human-understanding/index.html": "493fd3b4b9a6c385683ba0fff0c78516cb460d8d1d83af7327b54eebd45645e0",
     "foundations/representation-choices/index.html": "705c938c377dcb5aa15167724e82e9e440bd73a1891ce62630b7a813b09d13a6",
@@ -93,7 +93,7 @@
     "reference/source-policy/index.html": "2178e17a9537677f623e6702f08133955daa09fca1b1220580b0d346d8a38797",
     "reference/tags/index.html": "2f83762f0c49eef398b06994e0b8f183f0733893585815fbc8ce971bf695413e",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
-    "search/search_index.json": "1f76a0d615ffb3378f418f8ed0a5c9f3125fe6c910ea7f9472fc838f66eb7295",
+    "search/search_index.json": "ff2004ae2d9384f1d002789f2f7fe04e58727dc27f2a34c21243d4f584497970",
     "sitemap.xml": "2ccab2541779034ae018fb9e8fcc50acda20f05739d59c227a89eb0a0d22d3f5",
     "sitemap.xml.gz": "5aac0e0d197ab0e0927080e1089c57d421ba31617757452e36a173b9cdb25c3f",
     "source-inventory/index.html": "a1aa7840c960bce24aa6f649b171b5193c451bdf488bde46da36d342dbfd7130",
@@ -124,6 +124,6 @@
     "publisher": "scripts/publish-root.py@1"
   },
   "schema_version": "1.0",
-  "source_input_sha256": "87ed71de22cea41da8cdbb4b6b2bbb25e05d6df9a39468109115b460025e2b6c",
-  "source_revision": "a1ea12a526c53bd5b528e58e63d799959cc00074"
+  "source_input_sha256": "be0446b87ce9d3521a03f82ffae101dfb1253b9ae99376940f55903f2598d75c",
+  "source_revision": "e011f04a9877c1639a31980b5e32138a6c9536fd"
 }

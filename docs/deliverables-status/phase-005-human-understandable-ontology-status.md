@@ -47,4 +47,5 @@ apply the methods in a real concept-finding study.
 ### Version Record
 
 Engine commit: `b06e32c` (`Add deterministic EPUB extraction`).
-Wiki implementation commit pending closeout. No tag or push is planned.
+Wiki implementation commit: `e011f04` (`Apply information architecture to ontology design`).
+No tag or push is planned.
