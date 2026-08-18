@@ -24,7 +24,7 @@ demo.
   applicability, and freshness metadata for immutable sources.
 - `schemas/`: validation contracts for governed knowledge data.
 - `profiles/`: local-context examples; they do not become policy automatically.
-- Repository-root HTML and `publication-manifest.json`: generated output;
+- `docs/` HTML and root `publication-manifest.json`: generated output;
   never edit these by hand.
 
 ## Operating Rules
@@ -39,7 +39,7 @@ demo.
 - Every source-derived statement should cite a source page with a wiki link.
 - `wiki/log.md` is append-only; do not rewrite prior entries.
 - Re-run `llm-wiki lint` after meaningful wiki edits.
-- Treat `wiki/` as staging and `docs/` as canonical reviewed guidance.
+- Treat `wiki/` as staging and `source/` as canonical reviewed guidance.
   Extraction and model output are proposals, not approvals.
 - Keep stable `SRC-...`, `TOP-...`, and `KB-...` identifiers; never recycle
   them.

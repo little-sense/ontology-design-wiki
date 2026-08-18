@@ -19,7 +19,7 @@ def main() -> int:
     try:
         import pymupdf
     except ImportError as error:
-        raise SystemExit("PyMuPDF is required; see docs/installed-software.md") from error
+        raise SystemExit("PyMuPDF is required; see source/installed-software.md") from error
 
     source = args.pdf.resolve()
     document = pymupdf.open(source)

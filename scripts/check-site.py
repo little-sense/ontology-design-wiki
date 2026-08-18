@@ -29,7 +29,7 @@ class LinkParser(HTMLParser):
 
 def check_markdown(root: Path) -> list[str]:
     errors: list[str] = []
-    for page in sorted((root / "docs").rglob("*.md")):
+    for page in sorted((root / "source").rglob("*.md")):
         text = page.read_text(encoding="utf-8")
         rel = page.relative_to(root)
         if not text.startswith("---\n") or "\ntitle:" not in text.split("---", 2)[1]:
@@ -85,4 +85,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

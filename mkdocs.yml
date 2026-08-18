@@ -3,8 +3,8 @@ site_description: A source-grounded field guide to ontology design and LLM-assis
 site_url: https://little-sense.github.io/ontology-design-wiki/
 repo_url: https://github.com/little-sense/ontology-design-wiki
 repo_name: little-sense/ontology-design-wiki
-edit_uri: edit/main/docs/
-docs_dir: docs
+edit_uri: edit/main/source/
+docs_dir: source
 site_dir: site
 use_directory_urls: true
 strict: true

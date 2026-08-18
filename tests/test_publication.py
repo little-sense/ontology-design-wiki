@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-PUBLISHER = Path(__file__).resolve().parents[1] / "scripts" / "publish-root.py"
+PUBLISHER = Path(__file__).resolve().parents[1] / "scripts" / "publish-docs.py"
 
 
 class PublicationTests(unittest.TestCase):
@@ -36,7 +36,7 @@ class PublicationTests(unittest.TestCase):
         manifest = json.loads((root / "publication-manifest.json").read_text(encoding="utf-8"))
         self.assertIn("index.html", manifest["files"])
         self.assertEqual(self.run_publisher(stage, root, "--check").returncode, 0)
-        (root / "index.html").write_text("tampered", encoding="utf-8")
+        (root / "docs" / "index.html").write_text("tampered", encoding="utf-8")
         result = self.run_publisher(stage, root, "--check")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("Publication drift", result.stderr)
@@ -48,13 +48,13 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.run_publisher(stage, root).returncode, 0)
         (stage / "old.html").unlink()
         self.assertEqual(self.run_publisher(stage, root).returncode, 0)
-        self.assertFalse((root / "old.html").exists())
+        self.assertFalse((root / "docs" / "old.html").exists())
 
     def test_source_path_collision_fails_closed(self) -> None:
         temporary, root, stage = self.fixture()
         self.addCleanup(temporary.cleanup)
-        (stage / "docs").mkdir()
-        (stage / "docs" / "unsafe.html").write_text("unsafe", encoding="utf-8")
+        (stage / ".git").mkdir()
+        (stage / ".git" / "unsafe.html").write_text("unsafe", encoding="utf-8")
         result = self.run_publisher(stage, root)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("collide", result.stderr)
