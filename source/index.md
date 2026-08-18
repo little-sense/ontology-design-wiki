@@ -18,6 +18,7 @@ validated model.
 
 [Start with the orientation](start/index.md){ .md-button .md-button--primary }
 [See the controlled LLM architecture](llm-assisted/controlled-architecture.md){ .md-button }
+[Trace knowledge by source](knowledge/index.md){ .md-button }
 
 </div>
 

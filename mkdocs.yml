@@ -119,6 +119,30 @@ nav:
       - Corpus Guide: literature/index.md
       - Foundational Sources: literature/foundational-sources.md
       - LLM and Automation Sources: literature/llm-sources.md
+  - Source Knowledge Atlas:
+      - Atlas Overview: knowledge/index.md
+      - Source Records: knowledge/sources/index.md
+      - Key Concepts: knowledge/concepts.md
+      - Meta-Concepts: knowledge/meta-concepts.md
+      - Procedural Knowledge: knowledge/procedures.md
+      - Factual Knowledge: knowledge/facts.md
+      - Individual Sources:
+          - Introduction to Ontologies: knowledge/sources/src-ker-intro.md
+          - OntoClean: knowledge/sources/src-ontoclean.md
+          - Ontolingua: knowledge/sources/src-ontolingua.md
+          - Ontology Development 101: knowledge/sources/src-ontology101.md
+          - Building Large Knowledge-Based Systems: knowledge/sources/src-lenat-guha.md
+          - Information Architecture: knowledge/sources/src-information-architecture.md
+          - RDF LLM Benchmark: knowledge/sources/src-llm-rdf-bench.md
+          - Trustworthy AI and Cyc: knowledge/sources/src-trustworthy-cyc-2023.md
+          - LLMs4OL: knowledge/sources/src-llms4ol.md
+          - NeOn-GPT: knowledge/sources/src-neon-gpt.md
+          - LLM Ontology Generation: knowledge/sources/src-llm-generation.md
+          - Systematic Review: knowledge/sources/src-slr-2026.md
+          - LLM Resource Inventory: knowledge/sources/src-llm-resources-md.md
+          - LLM Inventory Snapshot: knowledge/sources/src-llm-resources-html.md
+          - Design Resource Inventory: knowledge/sources/src-design-resources-md.md
+          - Design Inventory Snapshot: knowledge/sources/src-design-resources-html.md
   - Reference:
       - Glossary: reference/glossary.md
       - Checklists: reference/checklists.md
@@ -155,3 +179,7 @@ nav:
       - Phase 005 Backlog: backlog/phase-005-human-understandable-ontology-backlog.md
       - Phase 005 Demo: demos/phase-005-human-understandable-ontology-demo.md
       - Phase 005 Status: deliverables-status/phase-005-human-understandable-ontology-status.md
+      - Phase 006 Requirements: phases/phase-006-source-knowledge-atlas-engineering-requirements.md
+      - Phase 006 Backlog: backlog/phase-006-source-knowledge-atlas-backlog.md
+      - Phase 006 Demo: demos/phase-006-source-knowledge-atlas-demo.md
+      - Phase 006 Status: deliverables-status/phase-006-source-knowledge-atlas-status.md

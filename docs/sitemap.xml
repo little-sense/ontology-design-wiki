@@ -29,6 +29,10 @@
          <lastmod>2026-08-18</lastmod>
     </url>
     <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/backlog/phase-006-source-knowledge-atlas-backlog/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-002-knowledge-system-hardening-status/</loc>
          <lastmod>2026-08-18</lastmod>
     </url>
@@ -45,6 +49,10 @@
          <lastmod>2026-08-18</lastmod>
     </url>
     <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/deliverables-status/phase-006-source-knowledge-atlas-status/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-002-knowledge-system-hardening-demo/</loc>
          <lastmod>2026-08-18</lastmod>
     </url>
@@ -58,6 +66,10 @@
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-005-human-understandable-ontology-demo/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/demos/phase-006-source-knowledge-atlas-demo/</loc>
          <lastmod>2026-08-18</lastmod>
     </url>
     <url>
@@ -78,6 +90,94 @@
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/foundations/what-is-an-ontology/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/concepts/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/facts/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/meta-concepts/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/procedures/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-design-resources-html/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-design-resources-md/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-information-architecture/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-ker-intro/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-lenat-guha/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-llm-generation/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-llm-rdf-bench/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-llm-resources-html/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-llm-resources-md/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-llms4ol/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-neon-gpt/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-ontoclean/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-ontolingua/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-ontology101/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-slr-2026/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/knowledge/sources/src-trustworthy-cyc-2023/</loc>
          <lastmod>2026-08-18</lastmod>
     </url>
     <url>
@@ -142,6 +242,10 @@
     </url>
     <url>
          <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-005-human-understandable-ontology-engineering-requirements/</loc>
+         <lastmod>2026-08-18</lastmod>
+    </url>
+    <url>
+         <loc>https://little-sense.github.io/ontology-design-wiki/phases/phase-006-source-knowledge-atlas-engineering-requirements/</loc>
          <lastmod>2026-08-18</lastmod>
     </url>
     <url>

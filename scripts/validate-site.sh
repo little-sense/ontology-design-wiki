@@ -10,6 +10,7 @@ trap cleanup EXIT
 
 cd "$ROOT"
 python3 scripts/validate-knowledge.py
+python3 scripts/validate-source-knowledge.py
 python3 scripts/evaluate-retrieval.py
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m mkdocs build --strict --site-dir "$STAGE"
@@ -17,6 +18,9 @@ python3 scripts/check-site.py "$STAGE"
 test -s "$STAGE/index.html"
 test -s "$STAGE/search/search_index.json"
 test -s "$STAGE/llm-assisted/controlled-architecture/index.html"
+test -s "$STAGE/knowledge/index.html"
+test -s "$STAGE/knowledge/sources/src-lenat-guha/index.html"
+test -s "$STAGE/robots.txt"
 python3 - "$STAGE" <<'PY'
 import http.server
 import socketserver
